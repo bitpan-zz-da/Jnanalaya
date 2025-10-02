@@ -1,0 +1,3026 @@
+[
+  {
+    "title": "Book of Proof",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/Book of Proof.pdf",
+    "category": "Math",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/163a355944e86ebfe37ed035f96c7235.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Calculus",
+    "author": "Gil Strang",
+    "path": "/Users/shankara/UG/math/Calculus - Gilbert Strang.pdf",
+    "category": "Math",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/e5b919ac1ff266e19ac627dfc5554c00.png",
+    "isFavorite": false
+  },
+  {
+    "title": " Vol 1 - Elementary Calculus",
+    "author": "Smirnov",
+    "path": "/Users/shankara/UG/math/Higher Mathematics/A Course of Higher Mathematics - Smirnov/Smirnov -  Vol 1 - Elementary Calculus.pdf",
+    "category": "A Course Of Higher Mathematics   Smirnov",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/4b464dab561f21b092d5a473079745af.png",
+    "isFavorite": false
+  },
+  {
+    "title": " Vol 4 - Integral and Partial Differential Equations",
+    "author": "Smirnov",
+    "path": "/Users/shankara/UG/math/Higher Mathematics/A Course of Higher Mathematics - Smirnov/Smirnov -  Vol 4 - Integral and Partial Differential Equations.pdf",
+    "category": "A Course Of Higher Mathematics   Smirnov",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/6088fa040634b884216bd9f6bc1a451f.png",
+    "isFavorite": false
+  },
+  {
+    "title": "A Course of Higher Mathematics - Vol 5 - Integration and Functional Analysis",
+    "author": " 4<8=8AB@0B>@",
+    "path": "/Users/shankara/UG/math/Higher Mathematics/A Course of Higher Mathematics - Smirnov/Smirnov - A Course of Higher Mathematics - Vol 5 - Integration and Functional Analysis.pdf",
+    "category": "A Course Of Higher Mathematics   Smirnov",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/7215d87b139a0fc10c6541d93444e02e.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Vol 2 - Advanced Calculus",
+    "author": "Smirnov",
+    "path": "/Users/shankara/UG/math/Higher Mathematics/A Course of Higher Mathematics - Smirnov/Smirnov - Vol 2 - Advanced Calculus.pdf",
+    "category": "A Course Of Higher Mathematics   Smirnov",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/cc824a462c97b97b82e04032bb919ef0.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Vol 3-1 - Linear Algebra",
+    "author": "Smirnov",
+    "path": "/Users/shankara/UG/math/Higher Mathematics/A Course of Higher Mathematics - Smirnov/Smirnov - Vol 3-1 - Linear Algebra.pdf",
+    "category": "A Course Of Higher Mathematics   Smirnov",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/cd278d946b701af022d56a4ba9d22978.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Vol 3-2 - Complex Variables Special Functions",
+    "author": "Smirnov",
+    "path": "/Users/shankara/UG/math/Higher Mathematics/A Course of Higher Mathematics - Smirnov/Smirnov - Vol 3-2 - Complex Variables Special Functions.pdf",
+    "category": "A Course Of Higher Mathematics   Smirnov",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/0058e7421f86d889c7739a0fd6a8a942.png",
+    "isFavorite": false
+  },
+  {
+    "title": "A Collection of Problems (Higher Mathematics) - Mir - 1984",
+    "author": "Bugrov, Nikolsky",
+    "path": "/Users/shankara/UG/math/Higher Mathematics/Bugrov, Nikolsky - A Collection of Problems (Higher Mathematics) - Mir - 1984.pdf",
+    "category": "Higher Mathematics",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/ad4774969c870613262324b46179f9ee.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Computational Mathematics",
+    "author": "Danilina, Dubrovskaya, Kvasha, Smirnov",
+    "path": "/Users/shankara/UG/math/Higher Mathematics/Danilina, Dubrovskaya, Kvasha, Smirnov - Computational Mathematics.pdf",
+    "category": "Higher Mathematics",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/337866628723f0913fade18762eba4c9.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Higher Mathematics",
+    "author": "Suvorov",
+    "path": "/Users/shankara/UG/math/Higher Mathematics/Suvorov - Higher Mathematics.pdf",
+    "category": "Higher Mathematics",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/8dd8ad2e934e58378a9a7d4f73dccbad.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Methods of Solving Problems in High-School Mathematics - Mir - 1986",
+    "author": "Tsypkin, Pinsky",
+    "path": "/Users/shankara/UG/math/Higher Mathematics/Tsypkin, Pinsky - Methods of Solving Problems in High-School Mathematics - Mir - 1986.pdf",
+    "category": "Higher Mathematics",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/274f185ea970a7f16bc9bcdb7467cbe0.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Some Applications of Mechanics to Mathematics",
+    "author": "Uspenskii",
+    "path": "/Users/shankara/UG/math/Higher Mathematics/Uspenskii - Some Applications of Mechanics to Mathematics.pdf",
+    "category": "Higher Mathematics",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/25d24b8414ca87a1f41088dd6298c4a3.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Mathematical Handbook - Higher Mathematics - Mir",
+    "author": "Vygodsky",
+    "path": "/Users/shankara/UG/math/Higher Mathematics/Vygodsky - Mathematical Handbook - Higher Mathematics - Mir.pdf",
+    "category": "Higher Mathematics",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/810bf58aa39e585fce225761ea507b9e.png",
+    "isFavorite": false
+  },
+  {
+    "title": "problems-in-higher-mathematics-minorsky",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/Higher Mathematics/problems-in-higher-mathematics-minorsky.pdf",
+    "category": "Higher Mathematics",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/08520efe234b6d298e2adc48c9e0f5fe.png",
+    "isFavorite": false
+  },
+  {
+    "title": "A S Mishchenko, Yu.P.Solovyev, A T Fomenko-Problems in Differential Geometry and Topology-Mir Publishers (1985)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/A S Mishchenko, Yu.P.Solovyev, A T Fomenko-Problems in Differential Geometry and Topology-Mir Publishers (1985).pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/7b3cd626b3e2f28197a92b4551cb7eac.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Problems in Geometry ",
+    "author": "A. Kutepov, A. Rubanov",
+    "path": "/Users/shankara/UG/math/MIR books and others/A. Kutepov, A. Rubanov - Problems in Geometry (1978, Mir Publishers).pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/abb5b90908cfb9eea255bafc7f2933fc.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Aleksandr_Sergeevich_Mishchenko,_A._Fomenko_A_Course_of_Differential_Geometry_and_Topology",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/Aleksandr_Sergeevich_Mishchenko,_A._Fomenko_A_Course_of_Differential_Geometry_and_Topology.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/b5c9378e0f09ce762fc6e082430ac4f0.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Combinatorial Topology - Vol. 1",
+    "author": "Aleksandrov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Aleksandrov - Combinatorial Topology - Vol. 1.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/0eed2b548af557af252bfaf1879cba54.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Combinatorial Topology - Vol. 2",
+    "author": "Aleksandrov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Aleksandrov - Combinatorial Topology - Vol. 2.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/c32e9646f92cce38c4f71007c0b336ec.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Combinatorial Topology - Vol. 3 ",
+    "author": "Aleksandrov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Aleksandrov - Combinatorial Topology - Vol. 3 .pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/77be492707207ff39e4a0b4cafd7246d.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Antonov-Vygodsky-Nikitin-Sankin-Problems-in-Elementary-Mathematics-for-Home-Study-Mir-1982",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/Antonov-Vygodsky-Nikitin-Sankin-Problems-in-Elementary-Mathematics-for-Home-Study-Mir-1982.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/676313678d93510a1f57cc74ff250e1c.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Mathematical Analysis - Differentiation and Integration",
+    "author": "Aramanovich, Guter, Lyusternik, Raukhvarger, Skanavi, Yanpol'skii",
+    "path": "/Users/shankara/UG/math/MIR books and others/Aramanovich, Guter, Lyusternik, Raukhvarger, Skanavi, Yanpol'skii - Mathematical Analysis - Differentiation and Integration.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/c9b942a9a76e92859e1bfd798975e95a.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Problems in Descriptive Geometry - Mir -1972",
+    "author": "Arustamov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Arustamov - Problems in Descriptive Geometry - Mir -1972.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/e3b303e9843d8e818a6a3811aa7e4e8f.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Inversions - Popular Lectures in Mathematics",
+    "author": "Bakel'man",
+    "path": "/Users/shankara/UG/math/MIR books and others/Bakel'man - Inversions - Popular Lectures in Mathematics.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/70d22a8bbf86a13e2b94722ae05e9073.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Signals and Circuits - Mir Publishers",
+    "author": "Baskakov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Baskakov - Signals and Circuits - Mir Publishers.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/6d3cef74fdc620debc3c0c6812f7e2bf.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Mathematical Analysis - A Brief Course for Engineering Students",
+    "author": "Bermant, Aramanovich",
+    "path": "/Users/shankara/UG/math/MIR books and others/Bermant, Aramanovich - Mathematical Analysis - A Brief Course for Engineering Students.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/2fcc029d576e2700cc6088b1ef33bbee.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Images Of Geometric Solids - Mir - 1985 - B0006EM1NY",
+    "author": "Beskin N M",
+    "path": "/Users/shankara/UG/math/MIR books and others/Beskin N M - Images Of Geometric Solids - Mir - 1985 - B0006EM1NY.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/21c3a950f7e23490f4fc085ea7d4a456.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Vector and Tensor Analysis With Applications",
+    "author": "Borisenko, Tarapov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Borisenko, Tarapov - Vector and Tensor Analysis With Applications.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/1467111379d8cf9fea1562a9961ff696.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Mathematical Analysis in Questions and Problems - Mir - 1988",
+    "author": "Butuzov (ed.)",
+    "path": "/Users/shankara/UG/math/MIR books and others/Butuzov (ed.) - Mathematical Analysis in Questions and Problems - Mir - 1988.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/322cf99ae307bc7fff7d6f7ade67d157.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Descriptive Geometry - The Higher School Publishing House - 1968",
+    "author": "Chahly",
+    "path": "/Users/shankara/UG/math/MIR books and others/Chahly - Descriptive Geometry - The Higher School Publishing House - 1968.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/c982719eedfb881d89210ef94437186a.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Complex-Numbers-in-Geometry-",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/Complex-Numbers-in-Geometry-.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/06d8ea6fb63ad027acb8cc8ea039fe0e.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Computational-Mathematics-",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/Computational-Mathematics-.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/cb69b47735a4cc38132bcada6eb992db.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Mathematical Games and Pastimes - Popular Lectures in Mathematics Vol 10",
+    "author": "Domoryad",
+    "path": "/Users/shankara/UG/math/MIR books and others/Domoryad - Mathematical Games and Pastimes - Popular Lectures in Mathematics Vol 10.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/ed0e0ddd2d2807b772c5c81e10521a81.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Mistakes in geometric proofs",
+    "author": "Dubnov, I͡A. S. (I͡Akov Semenovich), 1887-1957",
+    "path": "/Users/shankara/UG/math/MIR books and others/Dubnov - Mistakes in Geometric Proofs (Topics in Mathematics).pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/4048e7bb96f1f5a96573c02c980839e1.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Multicolor Problems (Mathematical Conversations Part 1)",
+    "author": "Dynkin, Uspenskii",
+    "path": "/Users/shankara/UG/math/MIR books and others/Dynkin, Uspenskii - Multicolor Problems (Mathematical Conversations Part 1).pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/f821af437d039f1500b2670d6296b959.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Random Walks (Mathematical Conversations Part 3)",
+    "author": "Dynkin, Uspenskii",
+    "path": "/Users/shankara/UG/math/MIR books and others/Dynkin, Uspenskii - Random Walks (Mathematical Conversations Part 3).pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/998f78e880b159f0ae825e1b8e62df2d.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Ershov-Palyutin-Mathematical_Logic-Mir-1984",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/Ershov-Palyutin-Mathematical_Logic-Mir-1984.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/a7bf30e870666c7e64c27f95c5f138ae.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Computational Methods of Linear Algebra",
+    "author": "Faddeeva",
+    "path": "/Users/shankara/UG/math/MIR books and others/Faddeeva - Computational Methods of Linear Algebra.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/005f5347ab0a062624fda16fc669b981.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Infinite Series Ramifications - Pocket Mathematical Library Course 4",
+    "author": "Fichtenholz",
+    "path": "/Users/shankara/UG/math/MIR books and others/Fichtenholz - Infinite Series Ramifications - Pocket Mathematical Library Course 4.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/020d306d05891202387188517bc321dd.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Theory of Space Time and Gravitation",
+    "author": "Fock",
+    "path": "/Users/shankara/UG/math/MIR books and others/Fock - The Theory of Space Time and Gravitation.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/87d59e0f382890da2c2c2255b68ab967.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Number systems",
+    "author": "Fomin, S. V. (Sergeĭ Vasilʹevich)",
+    "path": "/Users/shankara/UG/math/MIR books and others/Fomin - Number Systems.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/91e00b8ee5ce3376b827c995fe27ed00.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Theory of Matrices - Vol 1 - 1959",
+    "author": "Gantmacher",
+    "path": "/Users/shankara/UG/math/MIR books and others/Gantmacher - The Theory of Matrices - Vol 1 - 1959.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/976a467bd924fab2dc3df6b4ff533ed7.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Theory of Matrices - Vol 2 - 1959",
+    "author": "Gantmacher",
+    "path": "/Users/shankara/UG/math/MIR books and others/Gantmacher - The Theory of Matrices - Vol 2 - 1959.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/33e77cdb9c448c4e88af197a0366c3e8.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Selected problems in discrete mathematics",
+    "author": "Gavrilov,G.P",
+    "path": "/Users/shankara/UG/math/MIR books and others/Gavrilov Sapozhenko - Selected problems in discrete mathematics.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/2090e375a48627083ff1f0f76e2ee849.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Selected Problems on Discrete Mathematics - Mir - 1989",
+    "author": "Gavrilov, Sapozhenko",
+    "path": "/Users/shankara/UG/math/MIR books and others/Gavrilov, Sapozhenko - Selected Problems on Discrete Mathematics - Mir - 1989.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/3c736897e5c0480aa93f30652641a7c5.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Calculus of Variations",
+    "author": "Gelfand, Fomin",
+    "path": "/Users/shankara/UG/math/MIR books and others/Gelfand, Fomin - Calculus of Variations.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/aca551e24181697aa4be3acc97fcb89d.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Generalized Functions - Vol 6 - Representation Theory and Automorphic Forms",
+    "author": "Gelfand, Graev, Pyatetskii-Shapiro",
+    "path": "/Users/shankara/UG/math/MIR books and others/Gelfand, Graev, Pyatetskii-Shapiro - Generalized Functions - Vol 6 - Representation Theory and Automorphic Forms.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/4ec960f6815bd170a037318513ccd9d7.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Generalized Functions - Vol 5 - Integral Geometry and Representation Theory",
+    "author": "Gelfand, Graev, Vilenkin",
+    "path": "/Users/shankara/UG/math/MIR books and others/Gelfand, Graev, Vilenkin - Generalized Functions - Vol 5 - Integral Geometry and Representation Theory.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/49b396995996ac1b31f8c3ced667db08.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Generalized Functions - Vol 1 - Properties and Operations",
+    "author": "Gelfand, Shilov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Gelfand, Shilov - Generalized Functions - Vol 1 - Properties and Operations.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/808a0a304e2779b9812a8b755a34dd07.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Generalized Functions - Vol 2 - Spaces of Fundamental and Generalized Functions",
+    "author": "Gelfand, Shilov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Gelfand, Shilov - Generalized Functions - Vol 2 - Spaces of Fundamental and Generalized Functions.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/fe6622c17eb2d4b9688930c081838442.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Generalized Functions - Vol 3 - Theory of Differential Equations",
+    "author": "Gelfand, Shilov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Gelfand, Shilov - Generalized Functions - Vol 3 - Theory of Differential Equations.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/b28f05a96750ad5b7305cde541f9d8bd.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Generalized Functions - Vol 4 - Applications of Harmonic Analysis",
+    "author": "Gelfand, Vilenkin",
+    "path": "/Users/shankara/UG/math/MIR books and others/Gelfand, Vilenkin - Generalized Functions - Vol 4 - Applications of Harmonic Analysis.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/178f65a8fa052cec7c86f4e9a2740d6e.png",
+    "isFavorite": false
+  },
+  {
+    "title": "An Elementary Introduction to the Theory of Probability",
+    "author": "Gnedenko, Khinchin",
+    "path": "/Users/shankara/UG/math/MIR books and others/Gnedenko, Khinchin - An Elementary Introduction to the Theory of Probability.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/07e1900b6a4edbead47164b1518ec071.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Limit Distributions For Sums of Independent Random Variables",
+    "author": "Gnedenko, Kolmogorov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Gnedenko, Kolmogorov - Limit Distributions For Sums of Independent Random Variables.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/8e62d9f668be67db624c27ab135083e7.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Gnedenko Theory Of Probability",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/Gnedenko-Theory of Probability.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/d544f8472cb93c2b4f40a8bf1a012cb8.png",
+    "isFavorite": false
+  },
+  {
+    "title": "A Course in Descriptive Geometry - Mir - 1980",
+    "author": "Gordon, Sementsov-Ogievskii",
+    "path": "/Users/shankara/UG/math/MIR books and others/Gordon, Sementsov-Ogievskii - A Course in Descriptive Geometry - Mir - 1980.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/76c012ea7f1a9a237466d8ee33fea74f.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Shilov and Simplest Maxima and Minima Problems - Natanson",
+    "author": "How to Construct Graphs",
+    "path": "/Users/shankara/UG/math/MIR books and others/How to Construct Graphs - Shilov and Simplest Maxima and Minima Problems - Natanson.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/5274b31a453c6c5072492ca4e68efe5e.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Convex Figures - 1961",
+    "author": "I. M. Yaglom and V. G. Boltyanskii",
+    "path": "/Users/shankara/UG/math/MIR books and others/I. M. Yaglom and V. G. Boltyanskii - Convex Figures - 1961.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/25add5703060b304e0fd9af04be3e734.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Ikramov-Linear-Algebra-Problems-Book-Mir-1983",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/Ikramov-Linear-Algebra-Problems-Book-Mir-1983.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/65340011c08303828b6592a4bce6b868.png",
+    "isFavorite": false
+  },
+  {
+    "title": "In the Search for Beauty",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/In the Search for Beauty- Smilga.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/7993358b4ac304d104e847c564d87578.png",
+    "isFavorite": false
+  },
+  {
+    "title": "A Course of Mathematical Analysis",
+    "author": "Khinchin",
+    "path": "/Users/shankara/UG/math/MIR books and others/Khinchin - A Course of Mathematical Analysis.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/cb3b647333ce8f13762eed2e3eefda6a.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Eight Lectures on Mathematical Analysis",
+    "author": "Khinchin",
+    "path": "/Users/shankara/UG/math/MIR books and others/Khinchin - Eight Lectures on Mathematical Analysis.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/e3b807f44f117642cbed61920934a238.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Mathematical Foundations of Information Theory",
+    "author": "Khinchin",
+    "path": "/Users/shankara/UG/math/MIR books and others/Khinchin - Mathematical Foundations of Information Theory.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/1dea8ae7926452df081d5c90d47ef5ec.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Three Pearls of Number Theory - A. Khinchin (Dover, 1952) WW.djvu",
+    "author": "John",
+    "path": "/Users/shankara/UG/math/MIR books and others/Khinchin - Mathematical Foundations of Quantum Statistics (1).pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/c55ba4aa3bd51ddba2f345ec5c9dacfe.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Three Pearls of Number Theory - A. Khinchin (Dover, 1952) WW.djvu",
+    "author": "John",
+    "path": "/Users/shankara/UG/math/MIR books and others/Khinchin - Mathematical Foundations of Quantum Statistics.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/480dda25fc19e42ada29ad60908de53b.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Mathematical Foundations of Statistical Mechanics",
+    "author": "Khinchin",
+    "path": "/Users/shankara/UG/math/MIR books and others/Khinchin - Mathematical Foundations of Statistical Mechanics.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/e870bbb7d89e37dc1859c51fe3d7cee8.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Teaching of Mathematics",
+    "author": "Khinchin",
+    "path": "/Users/shankara/UG/math/MIR books and others/Khinchin - The Teaching of Mathematics.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/fa489ef22c456dfbe95b92cbcfc5a236.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Three Pearls of Number Theory - A. Khinchin (Dover, 1952) WW.djvu",
+    "author": "John",
+    "path": "/Users/shankara/UG/math/MIR books and others/Khinchin - Three Pearls of Number Theory.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/407f23b511b0a129eca8f4c0c256f956.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Problems in Analytic Geometry - Peace - ",
+    "author": "Kletenik",
+    "path": "/Users/shankara/UG/math/MIR books and others/Kletenik - Problems in Analytic Geometry - Peace - .pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/b40434d2729df3f88a995ad8f37fd32a.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Foundations of the Theory of Probability",
+    "author": "Kolmogorov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Kolmogorov - Foundations of the Theory of Probability.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/123f49b71919f00c77fe8bc403f6e367.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Basic concepts in quantum mechanics",
+    "author": "Kompaneet͡s, A. S. (Aleksandr Solomonovich)",
+    "path": "/Users/shankara/UG/math/MIR books and others/Korovkin - Limits and Continuity (Pocket Mathematical Library).pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/cc19b2744bda8dc8d99f73c3976f1974.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Differential Equations of Mathematical Physics - 1964",
+    "author": "Koshlyakov, Smirnov, Gliner",
+    "path": "/Users/shankara/UG/math/MIR books and others/Koshlyakov, Smirnov, Gliner - Differential Equations of Mathematical Physics - 1964.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/66b9f9db08302269d728a4d0b64866a4.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Geometrical Constructions With Compasses Only (Little Mathematics Library)",
+    "author": "Kostovskii",
+    "path": "/Users/shankara/UG/math/MIR books and others/Kostovskii - Geometrical Constructions With Compasses Only (Little Mathematics Library).pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/7c807a45f152bec7535508df65c131ae.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Krasnov-Kiseliev-Makarenko-Vector-Analysis-Mir-1983",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/Krasnov-Kiseliev-Makarenko-Vector-Analysis-Mir-1983.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/d2999f661046ae19ece6b7e42b8cf6a0.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Gelfand, Gerver, Kirillov, Konstantinov, Kushnirenko - 1969",
+    "author": "Learn Limits Through Problems! (Pocket Mathematical Library Workbook 2)",
+    "path": "/Users/shankara/UG/math/MIR books and others/Learn Limits Through Problems! (Pocket Mathematical Library Workbook 2) - Gelfand, Gerver, Kirillov, Konstantinov, Kushnirenko - 1969.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/587df7d27063b728e3071d579a81dec6.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The World is Built on Probability - Mir - 2023",
+    "author": "Lev Tarasov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Lev Tarasov - The World is Built on Probability - Mir - 2023.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/9aae6d87e1f1d96a66f36ca9d5c31500.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Lev-Tarasov-Calculus-Basic-Concepts-For-High-Schools-Mir-1988",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/Lev-Tarasov-Calculus-Basic-Concepts-For-High-Schools-Mir-1988.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/fc258d734dd96fbf68252300c2b64a9a.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Ten-decimal Tables of the Logarithms of Complex Numbers and for the Transformation from Cartesian to Polar Coordinates",
+    "author": "Lyusternik",
+    "path": "/Users/shankara/UG/math/MIR books and others/Lyusternik - Ten-decimal Tables of the Logarithms of Complex Numbers and for the Transformation from Cartesian to Polar Coordinates.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/5dfc6d922d9cb503f76aca618d7447ae.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Mathematical Analysis - Functions, Limits, Series, Continued Fractions",
+    "author": "Lyusternik Yanpol’skii",
+    "path": "/Users/shankara/UG/math/MIR books and others/Lyusternik Yanpol’skii - Mathematical Analysis - Functions, Limits, Series, Continued Fractions.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/224bb7797d69ffdbc19b4d82c4e75352.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Dynkin, Molchanov, Rozental, Tolpygo - 1969",
+    "author": "Mathematical Problems- An Anthology (Pocket Mathematical Library WB 3)",
+    "path": "/Users/shankara/UG/math/MIR books and others/Mathematical Problems- An Anthology (Pocket Mathematical Library WB 3) - Dynkin, Molchanov, Rozental, Tolpygo - 1969.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/e0d30de310e6ef8a40f988d52cebf697.png",
+    "isFavorite": false
+  },
+  {
+    "title": "part 1.cdr",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/MathematicsCanBeFun1.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/5107a60dd083d35b13d5600a269c4479.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Unsolved and Unsolvable Problems in Geometry",
+    "author": "Meschkowski",
+    "path": "/Users/shankara/UG/math/MIR books and others/Meschkowski - Unsolved and Unsolvable Problems in Geometry.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/5f3f21fe8910680c12b1ab7468a57bbd.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Modenov-Problems-In-Geometry-Mir-1981",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/Modenov-Problems-In-Geometry-Mir-1981.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/c5b2216a14d73646ddd6a02f090459a5.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Some Basic Problems of The Mathematical Theory of Elasticity",
+    "author": "Muskhelishvili",
+    "path": "/Users/shankara/UG/math/MIR books and others/Muskhelishvili - Some Basic Problems of The Mathematical Theory of Elasticity.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/73e75a60a6c200b79bcce58c5ae4d85f.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Myskis-introductory-mathematics-for-engineers-lectures-in-higher-mathematics-mir-1972-Complete",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/Myskis-introductory-mathematics-for-engineers-lectures-in-higher-mathematics-mir-1972-Complete.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/d63989de80be0ecdba6ad0a10b5d4822.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Differential And Integral Calculus Mir 1969",
+    "author": "N. Piskunov",
+    "path": "/Users/shankara/UG/math/MIR books and others/N. Piskunov - Differential And Integral Calculus Mir 1969.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/1cda375b672c16d45eeecdc8627e2ce0.png",
+    "isFavorite": false
+  },
+  {
+    "title": "A Course of Mathematical Analysis - Vol 1 - Mir",
+    "author": "Nikolsky",
+    "path": "/Users/shankara/UG/math/MIR books and others/Nikolsky - A Course of Mathematical Analysis - Vol 1 - Mir.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/c9da8bab62f0c26675d40d4905aac506.png",
+    "isFavorite": false
+  },
+  {
+    "title": "A Course of Mathematical Analysis - Vol 2 - Mir",
+    "author": "Nikolsky",
+    "path": "/Users/shankara/UG/math/MIR books and others/Nikolsky - A Course of Mathematical Analysis - Vol 2 - Mir.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/d7701eab81ff54a285e4b0700583bec8.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Differential and Integral Calculus - Volume 1 - Mir",
+    "author": "Piskunov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Piskunov - Differential and Integral Calculus - Volume 1 - Mir.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/3257f130a3c7a77b1e12473597065276.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Differential and Integral Calculus - Volume 2 - Mir",
+    "author": "Piskunov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Piskunov - Differential and Integral Calculus - Volume 2 - Mir.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/d241e086f98194510b57715363633058.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Analytical geometry - Mir Publishers - 1980",
+    "author": "Pogorelov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Pogorelov - Analytical geometry - Mir Publishers - 1980.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/d2aee5082fdc4497d7a487b555adc0df.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Differential Geometry - 1954",
+    "author": "Pogorelov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Pogorelov - Differential Geometry - 1954.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/770fad325781ad85c43b745296bc99e8.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Foundations of Combinatorial Topology",
+    "author": "Pontryagin",
+    "path": "/Users/shankara/UG/math/MIR books and others/Pontryagin - Foundations of Combinatorial Topology.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/536d995bc0062e8ff1268a2d51f991b5.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Ordinary Differential Equations",
+    "author": "Pontryagin",
+    "path": "/Users/shankara/UG/math/MIR books and others/Pontryagin - Ordinary Differential Equations.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/c4e5e77bf8840f82e20c114f36af29a6.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Lectures in Geometry - Semester 3 - Smooth Manifolds - Mir - 1989",
+    "author": "Postnikov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Postnikov - Lectures in Geometry - Semester 3 - Smooth Manifolds - Mir - 1989.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/f12942564da49dc511fc3497986f0b4c.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Lectures in Geometry - Semester I - Analytic Geometry",
+    "author": "Postnikov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Postnikov - Lectures in Geometry - Semester I - Analytic Geometry.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/617b2c1ddd65ab347c5c822855e9db10.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Lectures in Geometry - Semester V - Lie Group and Lie Algebras",
+    "author": "Postnikov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Postnikov - Lectures in Geometry - Semester V - Lie Group and Lie Algebras.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/7cfb1926c9c9a18c416de9e9f59728b3.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Lectures in Geometry Semester II - Linear Algebra and Differential Geometry",
+    "author": "Postnikov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Postnikov - Lectures in Geometry Semester II - Linear Algebra and Differential Geometry.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/89b06c00a4e0b77ce6d8ab3296a6249c.png",
+    "isFavorite": false
+  },
+  {
+    "title": "This Chancy, Chancy, Chancy World",
+    "author": "Leonard Rastrigin",
+    "path": "/Users/shankara/UG/math/MIR books and others/Rastrigin-This-Chancy-Chancy-Chancy-World-Mir-1984.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/15c7aa5058b5314974346e21cb6b5ace.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Gelfand, Gerver, Kirillov, Konstantinov, Kushnirenko - 1969",
+    "author": "Sequences and Combinatorial Problems (Pocket Mathematical Library Workbook 1)",
+    "path": "/Users/shankara/UG/math/MIR books and others/Sequences and Combinatorial Problems (Pocket Mathematical Library Workbook 1) - Gelfand, Gerver, Kirillov, Konstantinov, Kushnirenko - 1969.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/a30fc7f86e26d32874e3e33bb8369c3a.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The USSR Olympiad Problem Book",
+    "author": "Shklarsky, Chentzov, Yaglom",
+    "path": "/Users/shankara/UG/math/MIR books and others/Shklarsky, Chentzov, Yaglom - The USSR Olympiad Problem Book.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/4b923919d556b806893dd9f6184b04ff.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Method of statistical testing, Monte Carlo method",
+    "author": "Shreĭder, I͡U. A. (I͡Uliĭ Anatolʹevich)",
+    "path": "/Users/shankara/UG/math/MIR books and others/Shreider - Method of Statistical Testing - Monte Carlo Method.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/1d5f4aa299d78844e7b638b609c8d434.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Number systems",
+    "author": "Fomin, S. V. (Sergeĭ Vasilʹevich)",
+    "path": "/Users/shankara/UG/math/MIR books and others/Shreider - What is Distance_.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/a0c91aa48db37443d361742aa59f2b61.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Geometry",
+    "author": "Shuvalova",
+    "path": "/Users/shankara/UG/math/MIR books and others/Shuvalova - Geometry.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/7739ca7450771ad325a291c5ae8ed329.png",
+    "isFavorite": false
+  },
+  {
+    "title": "A Selection of Problems in the Theory of Numbers",
+    "author": "Sierpinski",
+    "path": "/Users/shankara/UG/math/MIR books and others/Sierpinski - A Selection of Problems in the Theory of Numbers.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/e741a4db8cf486dd2451f55c0c2768c5.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Applications of Functional Analysis in Mathematical Physics",
+    "author": "Sobolev",
+    "path": "/Users/shankara/UG/math/MIR books and others/Sobolev - Applications of Functional Analysis in Mathematical Physics.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/3631a995b008c2866a002f25e73587b8.png",
+    "isFavorite": false
+  },
+  {
+    "title": "One Hundred Problems in Elementary Mathematics",
+    "author": "Steinhaus",
+    "path": "/Users/shankara/UG/math/MIR books and others/Steinhaus - One Hundred Problems in Elementary Mathematics.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/31e029af5becb50de79a97184dc48277.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Mathematical Problems and Puzzles",
+    "author": "Straszewicz",
+    "path": "/Users/shankara/UG/math/MIR books and others/Straszewicz - Mathematical Problems and Puzzles.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/62f8f28a668569eafb3e48335315f222.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Topics in the Theory of Random Noise Vol 1",
+    "author": "Stratonovich",
+    "path": "/Users/shankara/UG/math/MIR books and others/Stratonovich - Topics in the Theory of Random Noise Vol 1.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/3a8b17f35f78430f8376eb2a61d1b9c1.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Topics in the Theory of Random Noise Vol 2",
+    "author": "Stratonovich",
+    "path": "/Users/shankara/UG/math/MIR books and others/Stratonovich - Topics in the Theory of Random Noise Vol 2.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/f3e7d58bbfb8a5ff07f832b859dfd231.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Problems in Probability Theory, Mathematical Statistics and Theory of Random Functions",
+    "author": "Sveshnikov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Sveshnikov - Problems in Probability Theory, Mathematical Statistics and Theory of Random Functions.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/3e477381f0c59bd3d0bdead424d49eec.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Partial Differential Equations of Mathematical Physics Vol. 1",
+    "author": "Tychonov, Samarski",
+    "path": "/Users/shankara/UG/math/MIR books and others/Tychonov, Samarski - Partial Differential Equations of Mathematical Physics Vol. 1.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/034ccf24ae65c6848fd3c27cac7995e7.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Partial Differential Equations of Mathematical Physics Vol. 2",
+    "author": "Tychonov, Samarski",
+    "path": "/Users/shankara/UG/math/MIR books and others/Tychonov, Samarski - Partial Differential Equations of Mathematical Physics Vol. 2.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/c18d91653b0287d405a3c4c1b12f83d6.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Problem solution - the _Large-Particle_ Method - NTT - 1971",
+    "author": "Vedyashkina et al.",
+    "path": "/Users/shankara/UG/math/MIR books and others/Vedyashkina et al. - Problem solution by the _Large-Particle_ Method - NTT - 1971.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/7d0ea9c029b97bc820aee3c494cb7cba.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Stories About Sets",
+    "author": "Vilenkin",
+    "path": "/Users/shankara/UG/math/MIR books and others/Vilenkin - Stories About Sets.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/deb76d897e39cf7292021ff81f42b316.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Method of Trigonometric Sums in the Theory of Numbers",
+    "author": "Vinogradov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Vinogradov - The Method of Trigonometric Sums in the Theory of Numbers.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/3332b3f591d8adedabe48ba3fa265147.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Vinogradov- Elements of Number Theory",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/Vinogradov- Elements of Number Theory.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/a384ea42e3c24a2624276d8b70cdbbe2.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Criteria for Divisibility",
+    "author": "Vorob'ev",
+    "path": "/Users/shankara/UG/math/MIR books and others/Vorob'ev - Criteria for Divisibility.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/d8807cbb0100fb914d6066f1343375f2.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Fibonacci Numbers (Popular Lectures in Mathematics)",
+    "author": "Vorob'ev",
+    "path": "/Users/shankara/UG/math/MIR books and others/Vorob'ev - Fibonacci Numbers (Popular Lectures in Mathematics).pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/00ad5bc52757063ec45e0e644055a17d.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Voyevodin-Linear-Algebra-Mir-1983",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/Voyevodin-Linear-Algebra-Mir-1983.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/87b6c26c182b04080ff07b93d327cbf1.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Challenging Mathematical Problems with Elementary Solution Vol. 2",
+    "author": "Yaglom, Yaglom",
+    "path": "/Users/shankara/UG/math/MIR books and others/Yaglom, Yaglom - Challenging Mathematical Problems with Elementary Solution Vol. 2.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/aff0d0de5e149abde6ce0e925437b6ba.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Challenging Mathematical Problems with Elementary Solutions Vol. 1 ",
+    "author": "Yaglom, Yaglom",
+    "path": "/Users/shankara/UG/math/MIR books and others/Yaglom, Yaglom - Challenging Mathematical Problems with Elementary Solutions Vol. 1 .pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/45904ac6ccd48665152caa4257e4149e.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Probability and Information",
+    "author": "Yaglom, Yaglom",
+    "path": "/Users/shankara/UG/math/MIR books and others/Yaglom, Yaglom - Probability and Information.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/5d8cfeb8f663204a6e9e4c229a04be77.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Did You Say Mathematics",
+    "author": "Yakov Khurgin",
+    "path": "/Users/shankara/UG/math/MIR books and others/Yakov Khurgin - Did You Say Mathematics - Mir Publishers (1984).pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/a942edfe292d2617b67fbabaa8b8e60d.png",
+    "isFavorite": false
+  },
+  {
+    "title": "A Brief Course in  Analytic Geometry",
+    "author": "Yefimov",
+    "path": "/Users/shankara/UG/math/MIR books and others/Yefimov - A Brief Course in  Analytic Geometry.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/d18b2ee21b2337636ccb4b9d850b8103.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Higher Mathematics for Beginners and its Application to Physics - Mir 1973",
+    "author": "Zeldovich",
+    "path": "/Users/shankara/UG/math/MIR books and others/Zeldovich - Higher Mathematics for Beginners and its Application to Physics - Mir 1973.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/330a043fafa14f929250ef0ad7acbefa.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Zeldovich, Yaglom Higher Math for Beginners",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/Zeldovich, Yaglom Higher Math for Beginners.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/363286b88257dbf6ea4d28f180275ec2.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Zeldovich-Myskis-Elements-of-Applied-Mathematics",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/Zeldovich-Myskis-Elements-of-Applied-Mathematics.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/dfbe219f7b84d8b60df58cbe8777ec9e.png",
+    "isFavorite": false
+  },
+  {
+    "title": "mikhailov-partial-differential-equations",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/mikhailov-partial-differential-equations.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/1c9ab81cac7df1f25e127e0f4f306d18.png",
+    "isFavorite": false
+  },
+  {
+    "title": "podolny-something-called-nothing",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/podolny-something-called-nothing.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/cef4e002d2bac1f344fc5ae380f36b1d.png",
+    "isFavorite": false
+  },
+  {
+    "title": "probability",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/probability.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/0e32a12caf9d1e78548c4681702bfab4.png",
+    "isFavorite": false
+  },
+  {
+    "title": "problems-and-exercises-in-integral-equations-krasnov-kiselev-makarenko",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/problems-and-exercises-in-integral-equations-krasnov-kiselev-makarenko.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/1d2b8770f4abdf75dae1dfa3cc34615f.png",
+    "isFavorite": false
+  },
+  {
+    "title": "recursion-sequences",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/recursion-sequences.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/27489acac4cd2d1fd3778795917bf667.png",
+    "isFavorite": false
+  },
+  {
+    "title": "JPG To PDF http://www.JPGPDF.net",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/rus-maths-mummy.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/aaca3b759e24e6ca5f718adddc5a826e.png",
+    "isFavorite": false
+  },
+  {
+    "title": "straight-lines-and-curves",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIR books and others/straight-lines-and-curves.pdf",
+    "category": "MIR Books And Others",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/ef54e629df0e5fd93cf811d97ca665eb.png",
+    "isFavorite": false
+  },
+  {
+    "title": "1440215041cde10f7e897cd5824c823c_hw3a",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIT open courseware/18.s66-spring-2003/static_resources/1440215041cde10f7e897cd5824c823c_hw3a.pdf",
+    "category": "Static Resources",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/ed5d573bc46181fcf9905eddd5696ce4.png",
+    "isFavorite": false
+  },
+  {
+    "title": "2be47111e31d128291ab5b47c47f54cc_hw2",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIT open courseware/18.s66-spring-2003/static_resources/2be47111e31d128291ab5b47c47f54cc_hw2.pdf",
+    "category": "Static Resources",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/85fe8760411e6e7259cedc2bdb4611a8.png",
+    "isFavorite": false
+  },
+  {
+    "title": "root.dvi",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIT open courseware/18.s66-spring-2003/static_resources/346f67ef080c67b821f97fe6dffea6c8_hw7.pdf",
+    "category": "Static Resources",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/1441f3eabae65d73d990dd3b20a7e408.png",
+    "isFavorite": false
+  },
+  {
+    "title": "78def713478283f3c29f7a2b6e2e973c_hw3",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIT open courseware/18.s66-spring-2003/static_resources/78def713478283f3c29f7a2b6e2e973c_hw3.pdf",
+    "category": "Static Resources",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/d8d55e6feab0929e64c5a0a4ab0e9ad7.png",
+    "isFavorite": false
+  },
+  {
+    "title": "root.dvi",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIT open courseware/18.s66-spring-2003/static_resources/9cc3f09ba3dde138af8f3b58505cb881_hw6.pdf",
+    "category": "Static Resources",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/22d33baead6b7c0856fe9269f878a427.png",
+    "isFavorite": false
+  },
+  {
+    "title": "root.dvi",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIT open courseware/18.s66-spring-2003/static_resources/9d42ddc75e74848510d779248dc9afb6_hw4.pdf",
+    "category": "Static Resources",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/aab5ea5ee87c04da5c86d5fe6375fadf.png",
+    "isFavorite": false
+  },
+  {
+    "title": "root.dvi",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIT open courseware/18.s66-spring-2003/static_resources/a4023bc9512c0e13b484d0c334378fab_hw5.pdf",
+    "category": "Static Resources",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/339f829064c3943d2a01f64e95369db6.png",
+    "isFavorite": false
+  },
+  {
+    "title": "ccf5bff3ab46d9dab265883a0b18a8f7_hw1",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/MIT open courseware/18.s66-spring-2003/static_resources/ccf5bff3ab46d9dab265883a0b18a8f7_hw1.pdf",
+    "category": "Static Resources",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/f97e2d2ea8da575411be36a41b586403.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Elements of Applied Funcational Analysis",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/free math books/AMS/open math notes/Elements of Applied Funcational Analysis.pdf",
+    "category": "Open Math Notes",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/91a7e100479c137e94b9f10852caf5a4.png",
+    "isFavorite": false
+  },
+  {
+    "title": "FO-PDE",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/free math books/AMS/open math notes/FO-PDE.pdf",
+    "category": "Open Math Notes",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/1bd4cdb1460b115b9fdc571ba66424fa.png",
+    "isFavorite": false
+  },
+  {
+    "title": "E026en",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/free math books/E026en.pdf",
+    "category": "Free Math Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/ea7612a687a7444d8314b2cafe699c07.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Euclid's Elements of Geometry",
+    "author": "Richard Fitzpatrick, University of Texas at Austin",
+    "path": "/Users/shankara/UG/math/free math books/Elements.pdf",
+    "category": "Free Math Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/1857053626b7712f0d22a2545e3078a6.png",
+    "isFavorite": false
+  },
+  {
+    "title": "college trigonometry",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/free math books/college trigonometry.pdf",
+    "category": "Free Math Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/1809e61ddc26ddb5ec7d18765f9f4a9b.png",
+    "isFavorite": false
+  },
+  {
+    "title": "How Euler Did It 02 Estimating the Basel Problem.PDF",
+    "author": "Administrator",
+    "path": "/Users/shankara/UG/math/free math books/how euler did it/HEDI-2003-12.pdf",
+    "category": "How Euler Did It",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/c7f22b1460f44ffd8bfd10fc28d3f6da.png",
+    "isFavorite": false
+  },
+  {
+    "title": "set_theory",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/free math books/set_theory.pdf",
+    "category": "Free Math Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/d740de61680df48063fee511914c783f.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Induction in Geometry (Little Mathematics Library)-Mir Publishers (1979)",
+    "author": "(Little Mathematics Library) L. I. Golovina and I. M. Yaglom",
+    "path": "/Users/shankara/UG/math/little mathematics library/(Little Mathematics Library) L. I. Golovina and I. M. Yaglom - Induction in Geometry (Little Mathematics Library)-Mir Publishers (1979).pdf",
+    "category": "Little Mathematics Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/547d973ed539ffb260d37a7a235e3ad0.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Method of Successive Approximations-Mir Publishers (1979)",
+    "author": "(Little mathematics library) N. IA Vilenkin",
+    "path": "/Users/shankara/UG/math/little mathematics library/(Little mathematics library) N. IA Vilenkin - Method of Successive Approximations-Mir Publishers (1979).pdf",
+    "category": "Little Mathematics Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/e4abe4068a90db67326ce7e67918b6b2.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Amelkin-Differential-Equations-in-Applications-Science-for-Everyone-Mir-1990",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/little mathematics library/Amelkin-Differential-Equations-in-Applications-Science-for-Everyone-Mir-1990.pdf",
+    "category": "Little Mathematics Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/2c83777662ce760140f2719e98aaa786.png",
+    "isFavorite": false
+  },
+  {
+    "title": "proof-in-geometry",
+    "author": "NONE",
+    "path": "/Users/shankara/UG/math/little mathematics library/Fetisov - Proof in Geometry - (Little Mathematics Library).pdf",
+    "category": "Little Mathematics Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/46cd239adcb1be5531a4fc5d5a7cf71c.png",
+    "isFavorite": false
+  },
+  {
+    "title": "I. F. Sharygin-Problems in Plane Geometry (Science for Everyone)  -Mir Publishers (1988)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/little mathematics library/I. F. Sharygin-Problems in Plane Geometry (Science for Everyone)  -Mir Publishers (1988).pdf",
+    "category": "Little Mathematics Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/fb605fb7fb1b998555e36e21968762e5.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Kaluzhnin-Fundamental-Theorem-of-Arithmetic-LML",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/little mathematics library/Kaluzhnin-Fundamental-Theorem-of-Arithmetic-LML.pdf",
+    "category": "Little Mathematics Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/29c58209e5a616f4f98656f435e165ef.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Shortest Lines Variational Problems  (Little Mathematics Library)",
+    "author": "Lyusternik",
+    "path": "/Users/shankara/UG/math/little mathematics library/Lyusternik - The Shortest Lines Variational Problems  (Little Mathematics Library).pdf",
+    "category": "Little Mathematics Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/e8aaa4a6b0e3edfe951e9bebe86843b1.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Problems in Solid Geometry (Science for Everyone) Mir 1986",
+    "author": "Sharygin",
+    "path": "/Users/shankara/UG/math/little mathematics library/Sharygin - Problems in Solid Geometry (Science for Everyone) Mir 1986.pdf",
+    "category": "Little Mathematics Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/87ba219fcd7560afa63554339abff96f.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Lobachevskian Geometry - Little Mathematics Library - Mir",
+    "author": "Smogorzhevsky",
+    "path": "/Users/shankara/UG/math/little mathematics library/Smogorzhevsky - Lobachevskian Geometry - Little Mathematics Library - Mir.pdf",
+    "category": "Little Mathematics Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/5d7420d19471f27723617bcd67ca3706.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Sobol-The-Monte-Carlo-Method-LML",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/little mathematics library/Sobol-The-Monte-Carlo-Method-LML.pdf",
+    "category": "Little Mathematics Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/d2b932a6389fb7a1713e80277df9742b.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Solodovnikov-Systems-of-Linear-Inequalities",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/little mathematics library/Solodovnikov-Systems-of-Linear-Inequalities.pdf",
+    "category": "Little Mathematics Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/6b500069fd49323a8e73312b47a8ecc9.png",
+    "isFavorite": false
+  },
+  {
+    "title": "(Little mathematics library) - B. A Rosenfeld, N. D. Sergeeva - Mir - 1977",
+    "author": "Stereographic projection",
+    "path": "/Users/shankara/UG/math/little mathematics library/Stereographic projection - (Little mathematics library) - B. A Rosenfeld, N. D. Sergeeva - Mir - 1977.pdf",
+    "category": "Little Mathematics Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/2cc61fc6b2a3095a359903792286d59a.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The.Method.Of.Mathematical.Induction_Sominskii_1961",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/little mathematics library/The.Method.Of.Mathematical.Induction_Sominskii_1961.pdf",
+    "category": "Little Mathematics Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/89211106b1f99ea8304aab7d09f887b2.png",
+    "isFavorite": false
+  },
+  {
+    "title": "LML - Post's Machine - Mir - 1983",
+    "author": "Uspensky",
+    "path": "/Users/shankara/UG/math/little mathematics library/Uspensky - LML - Post's Machine - Mir - 1983.pdf",
+    "category": "Little Mathematics Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/e4077374cb99883ca18dc29614ba7a3c.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Pascal's Triangle - PLM",
+    "author": "Uspensky",
+    "path": "/Users/shankara/UG/math/little mathematics library/Uspensky - Pascal's Triangle - PLM.pdf",
+    "category": "Little Mathematics Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/1bf9ac8da5b481f9b97af2bc6235fb80.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Uspensky-Godels-Incompleteness-Theorem-LML",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/little mathematics library/Uspensky-Godels-Incompleteness-Theorem-LML.pdf",
+    "category": "Little Mathematics Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/a08674bc0ee9253e754e91f2297214d8.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Let's Play Geometry",
+    "author": "L.N. Shevrin, V.G.Zhitomirsty",
+    "path": "/Users/shankara/UG/math/little mathematics library/Zhitomirski-Shervin-Lets_Play_Geometry.pdf",
+    "category": "Little Mathematics Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/2920f692d4ea0bb1b28040b07e668c6a.png",
+    "isFavorite": false
+  },
+  {
+    "title": "lml-remarkable-curves",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/little mathematics library/lml-remarkable-curves.pdf",
+    "category": "Little Mathematics Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/841d4eb595c81841a1a4c70a868a1ad5.png",
+    "isFavorite": false
+  },
+  {
+    "title": "primelst-1000",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/little mathematics library/primelst-1000.pdf",
+    "category": "Little Mathematics Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/9705b8a587594d18fbed976814932d2c.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Alan Turing Systems of Logic Based on Ordinals",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/alan_turing/Alan Turing Systems of Logic Based on Ordinals.pdf",
+    "category": "Alan Turing",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/a31b742947afb68917798538de13662d.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Alan Turing's Electronic Brain",
+    "author": "Copeland, B. Jack",
+    "path": "/Users/shankara/UG/math/math books collections/alan_turing/B. Jack Copeland Alan Turings Electronic Brain The Struggle to Build the ACE, the Worlds Fastest Computer.pdf",
+    "category": "Alan Turing",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/8636858ec0c097f629412296548b934c.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Charles Petzold The Annotated Turing A Guided Tour Through Alan Turings Historic Paper on Computability and the Turing Machine",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/alan_turing/Charles Petzold The Annotated Turing A Guided Tour Through Alan Turings Historic Paper on Computability and the Turing Machine.djvu",
+    "category": "Alan Turing",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/a805e7af4a99f98d858606efccc63b6f.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Alan Turing and the Invention of the Computer",
+    "author": "David Leavitt The Man Who Knew Too Much",
+    "path": "/Users/shankara/UG/math/math books collections/alan_turing/David Leavitt The Man Who Knew Too Much - Alan Turing and the Invention of the Computer.epub",
+    "category": "Alan Turing",
+    "extension": ".epub",
+    "thumbnail": "/thumbnails/c5be4514d0198dbb0be09d5d56cf52db.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Alan Turing: Computing Genius and Wartime Code Breaker",
+    "author": "Harry Henderson",
+    "path": "/Users/shankara/UG/math/math books collections/alan_turing/Henderson H. Alan Turing Computing genius and wartime code breaker.pdf",
+    "category": "Alan Turing",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/8d35a41bf86bd31a6303d5068d325a13.png",
+    "isFavorite": false
+  },
+  {
+    "title": "To Understand is to Invent",
+    "author": "Jean Piaget",
+    "path": "/Users/shankara/UG/math/math books collections/alan_turing/Jean Piaget - To Understand is to Invent_ The Future of Education (1973, Grossman Publishers).pdf",
+    "category": "Alan Turing",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/80156a27a8dd0946a4677af8d2ab111f.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Jim Eldridge-Alan Turing-A & C Black Publishers Ltd_Bloomsbury Publishing_A&C Black Childrens & Educational (2013)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/alan_turing/Jim Eldridge-Alan Turing-A & C Black Publishers Ltd_Bloomsbury Publishing_A&C Black Childrens & Educational (2013).epub",
+    "category": "Alan Turing",
+    "extension": ".epub",
+    "thumbnail": "/thumbnails/42fd0b5852d7ec392da48f6ae8e978fc.png",
+    "isFavorite": false
+  },
+  {
+    "title": "[Andrew_Hodges__(auth.),__Christof_Teuscher__(eds.(BookZZ.org)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/alan_turing/[Andrew_Hodges__(auth.),__Christof_Teuscher__(eds.(BookZZ.org).pdf",
+    "category": "Alan Turing",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/2cf05b64debb75ae06984f39b93b6962.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Alan Turing's Automatic Computing Engine ",
+    "author": "B. Jack Copeland",
+    "path": "/Users/shankara/UG/math/math books collections/alan_turing/[B._Jack_Copeland]_Alan_Turing's_Automatic_Computi(BookFi).pdf",
+    "category": "Alan Turing",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/f206e5b5ca6058a9f31118e79fea3cb2.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Break the code : cryptography for beginners",
+    "author": "Johnson, Bud",
+    "path": "/Users/shankara/UG/math/math books collections/alan_turing/[Bud_Johnson]_Break_the_Code_Cryptography_for_Beg(BookZZ.org).pdf",
+    "category": "Alan Turing",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/96c1850eb17cc5225aa973bdaee23c2c.png",
+    "isFavorite": false
+  },
+  {
+    "title": "[Dermot_Turing]_Prof_Alan_Turing_Decoded._A_Biogra(BookZZ.org)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/alan_turing/[Dermot_Turing]_Prof_Alan_Turing_Decoded._A_Biogra(BookZZ.org).epub",
+    "category": "Alan Turing",
+    "extension": ".epub",
+    "thumbnail": "/thumbnails/ff29059cf31026384ec5a23379fc9c59.png",
+    "isFavorite": false
+  },
+  {
+    "title": "SCI 427 - Artificial Intelligence, Evolutionary Computing and Metaheuristics",
+    "author": "Xin-She Yang (ed.)",
+    "path": "/Users/shankara/UG/math/math books collections/alan_turing/[Roman_V._Yampolskiy__(auth.),__Xin-She_Yang__(eds(BookZZ.org).pdf",
+    "category": "Alan Turing",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/139d5e753f2d7392706cd3ec06b36b34.png",
+    "isFavorite": false
+  },
+  {
+    "title": "[]_Alan_Turing_His_Work_and_Impact(BookZZ.org)",
+    "author": "\u00104<8=8AB@0B>@",
+    "path": "/Users/shankara/UG/math/math books collections/alan_turing/[]_Alan_Turing_His_Work_and_Impact(BookZZ.org).pdf",
+    "category": "Alan Turing",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/c5d65ed1bc3b7b5b41d99f15e5f4f43c.png",
+    "isFavorite": false
+  },
+  {
+    "title": "(History of Mathematics 27) John von Neumann_ Miklós Rédei (ed.)-John von Neumann_ Selected Letters-American Mathematical Society, London Mathematical Society (2005)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/john_von_newman/(History of Mathematics 27) John von Neumann_ Miklós Rédei (ed.)-John von Neumann_ Selected Letters-American Mathematical Society, London Mathematical Society (2005).pdf",
+    "category": "John Von Newman",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/861c99cad9cb0aaebd01e01363f58da1.png",
+    "isFavorite": false
+  },
+  {
+    "title": "(The Silliman Memorial Lectures Series) John von Neumann-Computer and the brain-Yale University Press (1979)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/john_von_newman/(The Silliman Memorial Lectures Series) John von Neumann-Computer and the brain-Yale University Press (1979).djvu",
+    "category": "John Von Newman",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/0ee5b771399904a413fdef71c5c75547.png",
+    "isFavorite": false
+  },
+  {
+    "title": "John von Neumann, Ray Kurzweil The Computer and the Brain",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/john_von_newman/John von Neumann, Ray Kurzweil The Computer and the Brain.epub",
+    "category": "John Von Newman",
+    "extension": ".epub",
+    "thumbnail": "/thumbnails/bf3b96f7e34172f6f1c2a484fb113217.png",
+    "isFavorite": false
+  },
+  {
+    "title": "[John_Von_Neumann,_F._Brody,_T._Vamos]_The_Neumann(BookFi)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/john_von_newman/[John_Von_Neumann,_F._Brody,_T._Vamos]_The_Neumann(BookFi).djvu",
+    "category": "John Von Newman",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/7ca395d87285d275d1a3adc86c2d3d60.png",
+    "isFavorite": false
+  },
+  {
+    "title": "[John_von_Neumann,_Israel_Halperin]_Continuous_geo(BookFi)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/john_von_newman/[John_von_Neumann,_Israel_Halperin]_Continuous_geo(BookFi).djvu",
+    "category": "John Von Newman",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/26e17a65e3540af2429b1b02b1839e01.png",
+    "isFavorite": false
+  },
+  {
+    "title": "[John_von_Neumann]_Functional_Operators,_The_Geome(BookFi)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/john_von_newman/[John_von_Neumann]_Functional_Operators,_The_Geome(BookFi).pdf",
+    "category": "John Von Newman",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/156388270351ba9287720ec28fb87601.png",
+    "isFavorite": false
+  },
+  {
+    "title": "[John_von_Neumann]_Functional_Operators,_Volume_1(BookFi)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/john_von_newman/[John_von_Neumann]_Functional_Operators,_Volume_1(BookFi).djvu",
+    "category": "John Von Newman",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/77fbfb988d8e5f48e10e178036bd43d0.png",
+    "isFavorite": false
+  },
+  {
+    "title": "[John_von_Neumann]_Mathematical_foundations_of_qua(BookFi)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/john_von_newman/[John_von_Neumann]_Mathematical_foundations_of_qua(BookFi).djvu",
+    "category": "John Von Newman",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/cd7428e8ca26b833de5b0c2ecb5466e0.png",
+    "isFavorite": false
+  },
+  {
+    "title": "[von_Neumann_J.]_Collected_works._Vol.6_Theory_of_(BookZZ.org)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/john_von_newman/[von_Neumann_J.]_Collected_works._Vol.6_Theory_of_(BookZZ.org).djvu",
+    "category": "John Von Newman",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/7b3ca96c7090455451d6a4ac781d54a2.png",
+    "isFavorite": false
+  },
+  {
+    "title": "von Neumann J. Collected works. Vol.1 Logic, Theory of Sets and Quantum Mechanics",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/john_von_newman/von Neumann J. Collected works. Vol.1 Logic, Theory of Sets and Quantum Mechanics.djvu",
+    "category": "John Von Newman",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/16676d8512479ca663650dc51decbae5.png",
+    "isFavorite": false
+  },
+  {
+    "title": "von Neumann J. Collected works. Vol.2 Operators, ergodic theory and almost periodic functions",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/john_von_newman/von Neumann J. Collected works. Vol.2 Operators, ergodic theory and almost periodic functions.djvu",
+    "category": "John Von Newman",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/6947a87aa9076341820057793c3edc35.png",
+    "isFavorite": false
+  },
+  {
+    "title": "von Neumann J. Collected works. Vol.3 Ring of operators",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/john_von_newman/von Neumann J. Collected works. Vol.3 Ring of operators.djvu",
+    "category": "John Von Newman",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/d26fa31db017e81dc53c931e21d5fbba.png",
+    "isFavorite": false
+  },
+  {
+    "title": "von Neumann J. Collected works. Vol.4 Continuous geometry and other topics",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/john_von_newman/von Neumann J. Collected works. Vol.4 Continuous geometry and other topics.djvu",
+    "category": "John Von Newman",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/fde9d62e56ef794a14ef3a4639812170.png",
+    "isFavorite": false
+  },
+  {
+    "title": "von Neumann J. Collected works. Vol.5 Design of computers, theory of automata and numerical analysis",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/john_von_newman/von Neumann J. Collected works. Vol.5 Design of computers, theory of automata and numerical analysis.djvu",
+    "category": "John Von Newman",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/96c3fee5763d0e028abe7703cecfb662.png",
+    "isFavorite": false
+  },
+  {
+    "title": "(Dover books on mathematics) Joseph J Rotman-Journey into mathematics _ an introduction to proofs-Dover Pub  (2007)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/(Dover books on mathematics) Joseph J Rotman-Journey into mathematics _ an introduction to proofs-Dover Pub  (2007).pdf",
+    "category": "Math Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/ae3107274709a7b952cd8cae85f83dff.png",
+    "isFavorite": false
+  },
+  {
+    "title": "(Head first series) Dawn Griffiths-Head First Statistics-O'Reilly Media (2009)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/(Head first series) Dawn Griffiths-Head First Statistics-O'Reilly Media (2009).pdf",
+    "category": "Math Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/a7b64ad8004e77ac4a630d162266f474.png",
+    "isFavorite": false
+  },
+  {
+    "title": "(MAA) Charles T. Salkind, James M. Earl-The contest problem. Book 3-Mathematical Association of America (MAA) (1973)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/(MAA) Charles T. Salkind, James M. Earl-The contest problem. Book 3-Mathematical Association of America (MAA) (1973).djvu",
+    "category": "Math Books",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/8d06d4ed7bb16ff880abd7a73491c673.png",
+    "isFavorite": false
+  },
+  {
+    "title": "(MAA) Ross Honsberger-From Erdos to Kiev_ Problems of olympiad caliber-The Mathematical Association of America (1997)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/(MAA) Ross Honsberger-From Erdos to Kiev_ Problems of olympiad caliber-The Mathematical Association of America (1997).djvu",
+    "category": "Math Books",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/9728fb64d3bf8e1dfab0a63a997fa4a9.png",
+    "isFavorite": false
+  },
+  {
+    "title": "(MAA) Ross Honsberger-In Polya's footsteps_ Miscellaneous problems and essays-The Mathematical Association of America (1997)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/(MAA) Ross Honsberger-In Polya's footsteps_ Miscellaneous problems and essays-The Mathematical Association of America (1997).djvu",
+    "category": "Math Books",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/2641def037e540318857e21348bf8523.png",
+    "isFavorite": false
+  },
+  {
+    "title": "(Master Math Series) Brita (Brita Immergut) Immergut-Master math_ solving word problems-Delmar Cengage Learning (2003)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/(Master Math Series) Brita (Brita Immergut) Immergut-Master math_ solving word problems-Delmar Cengage Learning (2003).djvu",
+    "category": "Math Books",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/0595aed5371961e482bd4563a992eb72.png",
+    "isFavorite": false
+  },
+  {
+    "title": "(Problem books in mathematics) Arthur Engel-Problem-solving strategies-Springer (1998)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/(Problem books in mathematics) Arthur Engel-Problem-solving strategies-Springer (1998).djvu",
+    "category": "Math Books",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/8de4778790219bf02676dc75b45d6681.png",
+    "isFavorite": false
+  },
+  {
+    "title": "(Problem books in mathematics) Edward Lozansky, Cecil Rousseau-Winning solutions-Springer (1996)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/(Problem books in mathematics) Edward Lozansky, Cecil Rousseau-Winning solutions-Springer (1996).djvu",
+    "category": "Math Books",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/a9d582c6a6f2f2d0f9ea8118a6f1f1ac.png",
+    "isFavorite": false
+  },
+  {
+    "title": "(Problem books in mathematics) Loren C. Larson-Problem-solving through problems-Springer-Verlag (1983)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/(Problem books in mathematics) Loren C. Larson-Problem-solving through problems-Springer-Verlag (1983).djvu",
+    "category": "Math Books",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/3a1f7752fea49078837541357dbff267.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Andrews W.-Magic Squares and Cubes (1917)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/Andrews W.-Magic Squares and Cubes (1917).djvu",
+    "category": "Math Books",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/7768852a94f44785f12deaa597eb2e76.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Henry Ernest Dudeney-The Canterbury Puzzles-FQ Books (2010)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/Henry Ernest Dudeney-The Canterbury Puzzles-FQ Books (2010).djvu",
+    "category": "Math Books",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/81d08ecb5c0aecac8583bf048b57be87.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Ilan Vardi-Computational Recreations in Mathematica-Addison-Wesley Professional (1991)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/Ilan Vardi-Computational Recreations in Mathematica-Addison-Wesley Professional (1991).djvu",
+    "category": "Math Books",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/abc7674069529f9e483c337cb952a1fe.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Mathematical Thinking - Problem Solving and Proofs 2nd ed - J. D'Angelo, D. West (Prentice-Hall, 2000) WW.djvu",
+    "author": "John",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/John P D'Angelo_ Douglas Brent West-Mathematical thinking _ problem-solving and proofs-Prentice Hall  (2000).pdf",
+    "category": "Math Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/79d4fd5e6019ea9dbbb63b33a358285a.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Kalid Azad-Math, Better Explained-CreateSpace Independent Publishing Platform (2013)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/Kalid Azad-Math, Better Explained-CreateSpace Independent Publishing Platform (2013).pdf",
+    "category": "Math Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/85bcd9b537417bbfe9b76af987f67cc7.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Philip J. Carter & Ken A. Russel-Beat the IQ Challenge. MENSA puzzles",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/Philip J. Carter & Ken A. Russel-Beat the IQ Challenge. MENSA puzzles.djvu",
+    "category": "Math Books",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/a20ce5f75d28f6fa060a71ba6c7fb164.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Concrete Mathematics",
+    "author": "Knuth and Patashnik",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/Ronald L. Graham, Donald E. Knuth, Oren Patashnik-Concrete mathematics _ a foundation for computer science-Addison-Wesley (cop. 1994).pdf",
+    "category": "Math Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/f0ed0b5f651f848a9164ccd4816f7670.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Stephen I. Brown, Marion I. Walter-The art of problem posing-Lawrence Erlbaum (2005)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/Stephen I. Brown, Marion I. Walter-The art of problem posing-Lawrence Erlbaum (2005).djvu",
+    "category": "Math Books",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/b3a56e8f6e24c1a6926aedd16730307a.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Alg_Complete",
+    "author": "Paul Dawkins",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/pauls/Alg_Complete.pdf",
+    "category": "Pauls",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/090de7f262c75659eb2c31b5ef75ff2b.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Alg_Complete_Assignments",
+    "author": "Paul Dawkins",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/pauls/Alg_Complete_Assignments.pdf",
+    "category": "Pauls",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/34352ef719958a11e704283808b85cbc.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Alg_Complete_Practice",
+    "author": "Paul Dawkins",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/pauls/Alg_Complete_Practice.pdf",
+    "category": "Pauls",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/feb581dea23ee189d33ee2c69ceb55e9.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Alg_Complete_Solutions",
+    "author": "Paul Dawkins",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/pauls/Alg_Complete_Solutions.pdf",
+    "category": "Pauls",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/c701eec869f5c222b5fe96a367cdd57f.png",
+    "isFavorite": false
+  },
+  {
+    "title": "John Stillwell-Elements of Mathematics_ From Euclid to Gödel-Princeton University Press (2016)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/princeton_university_press/John Stillwell-Elements of Mathematics_ From Euclid to Gödel-Princeton University Press (2016).pdf",
+    "category": "Princeton University Press",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/725654f5c736a37d96b33107a2ab8365.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Thinking in Problems: How Mathematicians Find Creative Solutions",
+    "author": "Roytvarf, Alexander A.",
+    "path": "/Users/shankara/UG/math/math books collections/math_books/thinking-in-problems-how-mathematicians-find-creative-solutions.9780817684051.63225.pdf",
+    "category": "Math Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/e6002316f8d37d3ddf0decc69c74b16f.png",
+    "isFavorite": false
+  },
+  {
+    "title": "(Graduate texts in mathematics  238) Martin Aigner-A Course in Enumeration -Springer (2007)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/(Graduate texts in mathematics  238) Martin Aigner-A Course in Enumeration -Springer (2007).pdf",
+    "category": "Mathematics",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/20ad9318e3ef576214c6bc2742498d51.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Mathematical Experience, Study Edition",
+    "author": "Philip J. Davis, Reuben Hersh, Elena Anne Marchisotto",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/(Modern Birkhäuser Classics) Philip J. Davis, Reuben Hersh, Elena Anne Marchisotto (auth.)-The Mathematical Experience, Study Edition  -Birkhäuser Basel (2012).pdf",
+    "category": "Mathematics",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/fd211c90aad9e8f9a3d9da2209a8b61c.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Euclid's Elements of Geometry",
+    "author": "Richard Fitzpatrick, University of Texas at Austin",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/Elements.pdf",
+    "category": "Mathematics",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/b5dfdbcdeb43c2c2163f60c9f956b7fe.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Frederick Mosteller Fifty Challenging Problems in Probability with Solutions",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/Frederick Mosteller Fifty Challenging Problems in Probability with Solutions.djvu",
+    "category": "Mathematics",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/ce56fb9984c246fc7a91b219f1789616.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Imre Lakatos, John Worrall, Elie Zahar-Proofs and Refutations_ The Logic of Mathematical Discovery-Cambridge University Press (1976)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/Imre Lakatos, John Worrall, Elie Zahar-Proofs and Refutations_ The Logic of Mathematical Discovery-Cambridge University Press (1976).pdf",
+    "category": "Mathematics",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/de02160ad115d223e5775efc875a5dd5.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Jason Wilkes-Burn Math Class_ And Reinvent Mathematics for Yourself-Basic Books (2016)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/Jason Wilkes-Burn Math Class_ And Reinvent Mathematics for Yourself-Basic Books (2016).epub",
+    "category": "Mathematics",
+    "extension": ".epub",
+    "thumbnail": "/thumbnails/72b4c2ecb71c2e4eec486261c939a491.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Richard Courant, Herbert Robbins-What Is Mathematics_ An Elementary Approach to Ideas and Methods, Second Edition  -Oxford University Press, USA (1996)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/Richard Courant, Herbert Robbins-What Is Mathematics_ An Elementary Approach to Ideas and Methods, Second Edition  -Oxford University Press, USA (1996).pdf",
+    "category": "Mathematics",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/afddb258f06f69f563acbca4c08f589a.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Rusczyk, Richard_ Lehoczky, Sandor-The art of problem solving. Volume 1, The basics-AoPS (2006)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/Rusczyk, Richard_ Lehoczky, Sandor-The art of problem solving. Volume 1, The basics-AoPS (2006).pdf",
+    "category": "Mathematics",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/c450179a944292c1510bca869c3c9949.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Timothy Gowers, June Barrow-Green, Imre Leader-The Princeton companion to mathematics-Princeton University Press (2008) (1)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/Timothy Gowers, June Barrow-Green, Imre Leader-The Princeton companion to mathematics-Princeton University Press (2008) (1).pdf",
+    "category": "Mathematics",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/43440cd72057c445ce07b8f5390997e9.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Journey through Genius: The Great Theorems of Mathematics  ",
+    "author": "William Dunham",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/William Dunham-Journey through Genius_ The Great Theorems of Mathematics (1991).pdf",
+    "category": "Mathematics",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/1a385e934b9bd67b7c55c5f2f064a5dd.png",
+    "isFavorite": false
+  },
+  {
+    "title": "[Carl_B._Boyer,_Uta_C._Merzbach]_A_History_of_Math(BookZZ.org)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/[Carl_B._Boyer,_Uta_C._Merzbach]_A_History_of_Math(BookZZ.org).pdf",
+    "category": "Mathematics",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/3d2048307d537948d358fff85db55a63.png",
+    "isFavorite": false
+  },
+  {
+    "title": "[John_Von_Neumann,_F._Brody,_T._Vamos]_The_Neumann(BookFi) (1)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/[John_Von_Neumann,_F._Brody,_T._Vamos]_The_Neumann(BookFi) (1).djvu",
+    "category": "Mathematics",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/5f1fe2bed989da59141ac4d1db799062.png",
+    "isFavorite": false
+  },
+  {
+    "title": "[Martin_Aigner,_Günter_M._Ziegler_(auth.)]_Proofs(BookZZ.org)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/[Martin_Aigner,_Günter_M._Ziegler_(auth.)]_Proofs(BookZZ.org).pdf",
+    "category": "Mathematics",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/4e479b3a2a394e6a4f2b243149acea7d.png",
+    "isFavorite": false
+  },
+  {
+    "title": "[Rusczyk,_Richard;_Lehoczky,_Sandor]_The_art_of_pr(BookZZ.org)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/[Rusczyk,_Richard;_Lehoczky,_Sandor]_The_art_of_pr(BookZZ.org).pdf",
+    "category": "Mathematics",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/a3f20fea28499208772e52ec7f156e32.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Discrete Mathematics for Computer Scientists",
+    "author": "Clifford Stein: Robert L. Drysdale: Kenneth Bogart",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/math/Cliff Stein, Robert Drysdale, Kenneth Bogart Discrete Mathematics for Computer Scientists  .pdf",
+    "category": "Math",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/170e28eaa2fd1bf5c8c03c99411a5c7e.png",
+    "isFavorite": false
+  },
+  {
+    "title": "9780691134932_ePDF.pdf",
+    "author": "Strogatz, Steven H.; Joffray, Don",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/math/Steven Strogatz The Calculus of Friendship What a Teacher and a Student Learned about Life while Corresponding about Math.pdf",
+    "category": "Math",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/313c1dff255a34ee07145bfe300bdb81.png",
+    "isFavorite": false
+  },
+  {
+    "title": "[Hugo_Steinhaus]_Mathematical_Snapshots,_Third_Edi(BookZZ.org)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/math/[Hugo_Steinhaus]_Mathematical_Snapshots,_Third_Edi(BookZZ.org).djvu",
+    "category": "Math",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/26d36b4f89993ea3bdeea7ade81c5e15.png",
+    "isFavorite": false
+  },
+  {
+    "title": "[Paul_Lockhart]_A_Mathematician's_Lament_How_Scho(BookZZ.org)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/math/[Paul_Lockhart]_A_Mathematician's_Lament_How_Scho(BookZZ.org).djvu",
+    "category": "Math",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/54ce50d58d41b94387f95c0c7e24c702.png",
+    "isFavorite": false
+  },
+  {
+    "title": "[Paul_Zeitz]_The_Art_and_Craft_of_Problem_Solving,(BookZZ.org)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/math/[Paul_Zeitz]_The_Art_and_Craft_of_Problem_Solving,(BookZZ.org).pdf",
+    "category": "Math",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/208b6e4bb035ff551ae9775593dfe8e2.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Joy of X",
+    "author": "Strogatz, Steven",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/math/[Strogatz,_Steven_Henry]_The_joy_of_X__a_guided_t(BookZZ.org).pdf",
+    "category": "Math",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/75487389daf89a8331399cbc72409edd.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Algebra_and_Trigonometry-OP",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/math/openstax/Algebra_and_Trigonometry-OP.pdf",
+    "category": "Openstax",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/c3e23c0419f830e80330c7ef09fa0aeb.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Calculus Volume 1",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/math/openstax/Calculus_Volume_1-OP.pdf",
+    "category": "Openstax",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/31f02007aab75f984781bb894c6545e3.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Calculus Volume 2",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/math/openstax/Calculus_Volume_2-OP.pdf",
+    "category": "Openstax",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/f1e9da7288f0a5678cb71ee0a90e8255.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Calculus Volume 3",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/math/openstax/Calculus_Voume_3-OP.pdf",
+    "category": "Openstax",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/e9f5a08e8691d4217d232ec279119d5f.png",
+    "isFavorite": false
+  },
+  {
+    "title": "College_Algebra-OP",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/math/openstax/College_Algebra-OP.pdf",
+    "category": "Openstax",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/8a8c1452bd894517e4f9552ff52a0660.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Introductory Statistics",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/math/openstax/Introductory_Statistics-OP.pdf",
+    "category": "Openstax",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/b530187c29e504141996c04124367541.png",
+    "isFavorite": false
+  },
+  {
+    "title": "OpenStax_Precalc_2015_v2-OP",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/math/openstax/OpenStax_Precalc_2015_v2-OP.pdf",
+    "category": "Openstax",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/52bcdc08fb4efcc13fa73ad4e9272bda.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Prealgebra",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/math/openstax/Prealgebra-OP.pdf",
+    "category": "Openstax",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/40deb95b917e3352a657ae43efd952a4.png",
+    "isFavorite": false
+  },
+  {
+    "title": "9781137025487",
+    "author": "Juliane House",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/puzzles/(Palgrave Advances in Language and Linguistics 6) Juliane House-Translation a multidisciplinary approach-Palgrave Macmillan (2014).pdf",
+    "category": "Puzzles",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/3113f0df197b62e64bca719466a5eb25.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Martin Gardner Wheels, Life, Ocred",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/puzzles/Martin Gardner Wheels, Life, Ocred.djvu",
+    "category": "Puzzles",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/6748419b6d98c21ea72edc2b6050f7f3.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Martin Gardner-More mathematical puzzles and diversions-Pelican books (1961)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/puzzles/Martin Gardner-More mathematical puzzles and diversions-Pelican books (1961).djvu",
+    "category": "Puzzles",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/b1b0e9be21e46aab6ac44e2bff59e55e.png",
+    "isFavorite": false
+  },
+  {
+    "title": "[Ilan_Vardi]_Computational_Recreations_in_Mathemat(BookZZ.org)",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/math books collections/mathematics/puzzles/[Ilan_Vardi]_Computational_Recreations_in_Mathemat(BookZZ.org).djvu",
+    "category": "Puzzles",
+    "extension": ".djvu",
+    "thumbnail": "/thumbnails/4be70e08ea13cec45a145e9304e75a6e.png",
+    "isFavorite": false
+  },
+  {
+    "title": "0607607",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/millenium problems/poincare conjecture/0607607.pdf",
+    "category": "Poincare Conjecture",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/0dd69b87315aff1a9d1565f31acc53b7.png",
+    "isFavorite": false
+  },
+  {
+    "title": "arXiv:math/0211159v1  [math.DG]  11 Nov 2002",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/millenium problems/poincare conjecture/G Perelman/0211159.pdf",
+    "category": "G Perelman",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/bd9b75d67b29639c47f71003407b3989.png",
+    "isFavorite": false
+  },
+  {
+    "title": "0303109",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/millenium problems/poincare conjecture/G Perelman/0303109.pdf",
+    "category": "G Perelman",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/fa9857e61802a0fcbe8981794f4eb74a.png",
+    "isFavorite": false
+  },
+  {
+    "title": "0307245",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/millenium problems/poincare conjecture/G Perelman/0307245.pdf",
+    "category": "G Perelman",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/ff57aed6ac398cb165ae9c4cb0336abf.png",
+    "isFavorite": false
+  },
+  {
+    "title": "1302.1479",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/numbers papers/1302.1479.pdf",
+    "category": "Numbers Papers",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/3e553453988797fe5980cefc890f2f6a.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Elementary College Geometry (2021 ed.)",
+    "author": "Henry Africk",
+    "path": "/Users/shankara/UG/math/open textbook library/Elementary College Geometry (2021 ed.).pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/41f9c4565f817c5c0b984c0a19b2cb17.png",
+    "isFavorite": false
+  },
+  {
+    "title": "A Gentle Introduction to the Art of Mathematics",
+    "author": "Joseph E. Fields",
+    "path": "/Users/shankara/UG/math/open textbook library/GIAM.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/16b215ccfb13bc1600369c75ec8b8dfd.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Title",
+    "author": "Author",
+    "path": "/Users/shankara/UG/math/open textbook library/Introduction to Mathematical Analysis I - 2nd Edition.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/82adcd21ccbe047989a31d0099093b0b.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Measure, Integration & Real Analysis",
+    "author": "Sheldon Axler",
+    "path": "/Users/shankara/UG/math/open textbook library/MIRA.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/33b4ae2bd48abc7e910abab3eb691027.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Math in Society: Edition 2.5",
+    "author": "Pierce College",
+    "path": "/Users/shankara/UG/math/open textbook library/MathinSociety.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/34d537d5180f84b92bfdf7c2bef84ed8.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Nicholson-OpenLAWA",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/open textbook library/Nicholson-OpenLAWA.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/d40166a219f20354b493e7704b974852.png",
+    "isFavorite": false
+  },
+  {
+    "title": "TeaTimeLinearAlgebra-edition02",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/open textbook library/TeaTimeLinearAlgebra-edition02.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/0c9e3c4dca4e5320a32c8327f41f197e.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Technical Mathematics",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/open textbook library/Technical-Mathematics-1612210701._print.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/e973d340c123483ffcf0859b0b27f2f7.png",
+    "isFavorite": false
+  },
+  {
+    "title": "cover.pdf",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/open textbook library/Transition to Higher Mathematics_ Structure and Proof (Second Edi.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/1de4da3161b4dd096b4f3b1c2de1114d.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Trigonometry",
+    "author": "Ted Sundstrom and Steven Schlicker",
+    "path": "/Users/shankara/UG/math/open textbook library/Trigonometry.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/42deb19188f26c5e5315e7a5a26a4f4d.png",
+    "isFavorite": false
+  },
+  {
+    "title": "advanced problems in mathematics",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/open textbook library/advanced problems in mathematics.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/f4aa1976dfdb640fed126463742c96b6.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Applied Discrete Structures",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/open textbook library/applied discrete structures.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/73fa98e7b14f93c4ce33b389f81a9fef.png",
+    "isFavorite": false
+  },
+  {
+    "title": "basic-algebra-web",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/open textbook library/basic-algebra-web.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/0ecc9b2799bdcd3c48997f57b2654866.png",
+    "isFavorite": false
+  },
+  {
+    "title": "A Computational Introduction to Number Theory and Algebra (Version 2)",
+    "author": "Victor Shoup",
+    "path": "/Users/shankara/UG/math/open textbook library/computational introduction to number theory and algebra.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/380dffb842ad26838211d3f8dacc4a68.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Elementary Algebra",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/open textbook library/elem-alg.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/0d1caa3a381a682b42394411a92b4fc8.png",
+    "isFavorite": false
+  },
+  {
+    "title": "essence of mathematics",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/open textbook library/essence of mathematics.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/fcc73688cf66de4696458f5e9a55ee25.png",
+    "isFavorite": false
+  },
+  {
+    "title": "euclid-a4",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/open textbook library/euclid-a4.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/8d5d54dfdf2e0898f06a8548c3e3901d.png",
+    "isFavorite": false
+  },
+  {
+    "title": "int-algebra",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/open textbook library/int-algebra.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/83e605775c8a471b7db139f95d809ce1.png",
+    "isFavorite": false
+  },
+  {
+    "title": "intro to prob",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/open textbook library/intro to prob.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/8ab2ff7d4cd4722b3eb7e6a01d37aa0d.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Making up Numbers: A History of Invention in Mathematics",
+    "author": "Ekkehard Kopp",
+    "path": "/Users/shankara/UG/math/open textbook library/making up numbers.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/5bd3043da8e9fdaa32b5523ce0bf5cde.png",
+    "isFavorite": false
+  },
+  {
+    "title": "A Primer of Real Analysis",
+    "author": "Dan Sloughter",
+    "path": "/Users/shankara/UG/math/open textbook library/primer-real-analysis.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/873845de9b0c2ad1d2a648c75bcb8df5.png",
+    "isFavorite": false
+  },
+  {
+    "title": "scc_introductory_algebra_book_spring_2013",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/open textbook library/scc_introductory_algebra_book_spring_2013.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/96fc352a7b90733e8316ac8e670a43c2.png",
+    "isFavorite": false
+  },
+  {
+    "title": "teaching mathematics",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/open textbook library/teaching mathematics.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/bb9613ae511a0cce75b273f4c2a988de.png",
+    "isFavorite": false
+  },
+  {
+    "title": "trig",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/open textbook library/trig.pdf",
+    "category": "Open Textbook Library",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/9db0b5c40860f5ad4bd08320c1b1f3d5.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Calculus Volume 1",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/openstax/Calculus_Volume_1_-_WEB_68M1Z5W.pdf",
+    "category": "Openstax",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/3080529a39777bcae932b5a93b6aac40.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Elementary Algebra 2e",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/openstax/ElementaryAlgebra2e-WEB_3zxfu3Z.pdf",
+    "category": "Openstax",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/26d55af5dbe69873307a64c500070b53.png",
+    "isFavorite": false
+  },
+  {
+    "title": "World History Volume 2, from 1400",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/openstax/World_History_Volume_2-WEB_LdwoslB.pdf",
+    "category": "Openstax",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/9b1b035d356a6f858629af08c8bd12be.png",
+    "isFavorite": false
+  },
+  {
+    "title": "3x+1 problem",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/papers/3x+1 problem.pdf",
+    "category": "Papers",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/2ae465d501dc695dfd15a29b9e7df090.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Atiyah-Bott",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/papers/Atiyah-Bott.pdf",
+    "category": "Papers",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/4e46937f544f66c89a4ffc80c4ce8f19.png",
+    "isFavorite": false
+  },
+  {
+    "title": "RH brian conrey",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/papers/RH brian conrey.pdf",
+    "category": "Papers",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/27f87d2923d9ff102963c4c1187766de.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Wilkins-translation",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/papers/Wilkins-translation.pdf",
+    "category": "Papers",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/e1529fb489ca9a161ed04d322387d685.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Bounded gaps between primes",
+    "author": "Yitang Zhang",
+    "path": "/Users/shankara/UG/math/papers/bounded gaps between primes.pdf",
+    "category": "Papers",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/9ae14ad23138e927d2bf33b7f80ccf39.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Early History of the Fields Medal, Volume 49, Number 7",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/papers/comm-riehm.pdf",
+    "category": "Papers",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/562ca0e4303d3a40fc6cc52cb39f9951.png",
+    "isFavorite": false
+  },
+  {
+    "title": "how to write mathematics",
+    "author": "halmos",
+    "path": "/Users/shankara/UG/math/papers/halmos - how to write mathematics.pdf",
+    "category": "Papers",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/b070fa5a877ab22fa4b198ef128269cf.png",
+    "isFavorite": false
+  },
+  {
+    "title": "arXiv:1312.5160v1  [math.NT]  18 Dec 2013",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/papers/numbers as functions.pdf",
+    "category": "Papers",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/ea30218f4858aff7b451b169003492af.png",
+    "isFavorite": false
+  },
+  {
+    "title": "on proof and progress in mathematics",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/papers/on proof and progress in mathematics.pdf",
+    "category": "Papers",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/a4256ddb0f6cc2e623d5e9b6c970caf7.png",
+    "isFavorite": false
+  },
+  {
+    "title": "shannon1948.dvi",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/papers/shannon1948.pdf",
+    "category": "Papers",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/882a456c071901db0be001109c92a917.png",
+    "isFavorite": false
+  },
+  {
+    "title": "shannon38.pdf",
+    "author": "bruck",
+    "path": "/Users/shankara/UG/math/papers/shannon38.pdf",
+    "category": "Papers",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/cf99e4a6b4f6fffae2df1910e468d63a.png",
+    "isFavorite": false
+  },
+  {
+    "title": "small gaps between primes",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/papers/small gaps between primes.pdf",
+    "category": "Papers",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/a6a4afcf7f815293aa154bda028c83ef.png",
+    "isFavorite": false
+  },
+  {
+    "title": "wigner",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/papers/wigner.pdf",
+    "category": "Papers",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/201a89376abc83651b16652d07c19d18.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Notes on Perfect Numbers",
+    "author": "César Aguilera",
+    "path": "/Users/shankara/UG/math/perfect , ore numbers/Colorin_Perfect_Numbers.pdf",
+    "category": "Perfect , Ore Numbers",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/534ca7b6ed96f4ccfc8f6877a07bddbb.png",
+    "isFavorite": false
+  },
+  {
+    "title": "P:\\IM\\im.DVI",
+    "author": "klaus",
+    "path": "/Users/shankara/UG/math/project euclid/1057768559.pdf",
+    "category": "Project Euclid",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/a2c632478ecfcb62da4518b44e2f5b7f.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Project Gutenberg eBook #37157: Science and Hypothesis.",
+    "author": "Henri Poincaré",
+    "path": "/Users/shankara/UG/math/public domain books/Science and Hypothesis - henri poincare.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/c184ebd6574d563d49de6d2ba505d72b.png",
+    "isFavorite": false
+  },
+  {
+    "title": "riverburg",
+    "author": "a review of algebra",
+    "path": "/Users/shankara/UG/math/public domain books/a review of algebra - riverburg.epub",
+    "category": "Public Domain Books",
+    "extension": ".epub",
+    "thumbnail": "/thumbnails/a163f22c326a7cdb4e0a9004156acc9e.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Project Gutenberg eBook #32625: A treatise on probability",
+    "author": "John Maynard Keynes",
+    "path": "/Users/shankara/UG/math/public domain books/a treatise on probability - john maynard keynes.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/d6229a6b10854854dcac0f443d3ae1ed.png",
+    "isFavorite": false
+  },
+  {
+    "title": "louis couturat",
+    "author": "algebra of logic",
+    "path": "/Users/shankara/UG/math/public domain books/algebra of logic - louis couturat.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/5fe620f0f764295e8244a68fdacdfccb.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Project Gutenberg eBook #38769: A Course of Pure Mathematics",
+    "author": "Godfrey Harold Hardy",
+    "path": "/Users/shankara/UG/math/public domain books/course of pure mathematics - g h hardy.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/cabcf5d94e5e67412ad55536392d2a9a.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Project Gutenberg eBook #39041: Elementary illustrations of the differential and integral calculus.",
+    "author": "Augustus De Morgan",
+    "path": "/Users/shankara/UG/math/public domain books/elementary illustrations of differential and integral calculus - augustus de morgan.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/9289338907e44456872c4b18007c59c4.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Project Gutenberg eBook #36640: Lectures on Elementary Mathematics",
+    "author": "Joseph Louis LaGrange",
+    "path": "/Users/shankara/UG/math/public domain books/elementary mathematics - lagrange.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/8525846c7634ebcaf6fc88e715546387.png",
+    "isFavorite": false
+  },
+  {
+    "title": "richard dedekind",
+    "author": "essays on theory of numbers",
+    "path": "/Users/shankara/UG/math/public domain books/essays on theory of numbers - richard dedekind.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/3dbf3b232a0928b5dcc6ff15e91be14e.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Project Gutenberg eBook #36670: The First Steps in Algebra",
+    "author": "George Albert Wentworth",
+    "path": "/Users/shankara/UG/math/public domain books/first steps in algebra - g a wentworth.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/fa84f71458ca7ddfb07bb913ddf0c477.png",
+    "isFavorite": false
+  },
+  {
+    "title": "david hilbert",
+    "author": "foundations of geometry",
+    "path": "/Users/shankara/UG/math/public domain books/foundations of geometry - david hilbert.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/f942599dc9cffbeb4c930e2e6ba2a3e0.png",
+    "isFavorite": false
+  },
+  {
+    "title": "william elwood",
+    "author": "fourier's series",
+    "path": "/Users/shankara/UG/math/public domain books/fourier's series - william elwood.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/7144b0f503651c3c7afd5a2a5a354c1d.png",
+    "isFavorite": false
+  },
+  {
+    "title": "jerry and robert",
+    "author": "golden mean",
+    "path": "/Users/shankara/UG/math/public domain books/golden mean by jerry and robert.epub",
+    "category": "Public Domain Books",
+    "extension": ".epub",
+    "thumbnail": "/thumbnails/110fbd96a92f958b2116ae912943b4e2.png",
+    "isFavorite": false
+  },
+  {
+    "title": "karpinski, eugene smith",
+    "author": "hindu arabic numeral",
+    "path": "/Users/shankara/UG/math/public domain books/hindu arabic numeral - karpinski, eugene smith.epub",
+    "category": "Public Domain Books",
+    "extension": ".epub",
+    "thumbnail": "/thumbnails/fe2d9960d958f34687078fc60a5d88ff.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Project Gutenberg eBook #31061: A History of Mathematics",
+    "author": "Florian Cajori",
+    "path": "/Users/shankara/UG/math/public domain books/history of mathematics - florian cajori.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/eab53cdab264ab8a4faa7aa6a1870610.png",
+    "isFavorite": false
+  },
+  {
+    "title": "unknown",
+    "author": "list of factorial math constants",
+    "path": "/Users/shankara/UG/math/public domain books/list of factorial math constants - unknown.epub",
+    "category": "Public Domain Books",
+    "extension": ".epub",
+    "thumbnail": "/thumbnails/26eba2009c7b3207b41ed480dc35ff62.png",
+    "isFavorite": false
+  },
+  {
+    "title": "logic deductive and inductive ",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/public domain books/logic deductive and inductive .epub",
+    "category": "Public Domain Books",
+    "extension": ".epub",
+    "thumbnail": "/thumbnails/542ec9f97aa8075f9f0c92f1b3bc68f7.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Project Gutenberg eBook #57359: The Logic of Chance.",
+    "author": "John Venn",
+    "path": "/Users/shankara/UG/math/public domain books/logic of chance - john venn.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/c18df64f99fb78377b6c2523435d047f.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Project Gutenberg eBook #36884: The Mathematical Analysis of Logic",
+    "author": "George Boole",
+    "path": "/Users/shankara/UG/math/public domain books/mathematical analysis of logic - george boole.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/261ca886876b1bb44cf50ce0b74b475e.png",
+    "isFavorite": false
+  },
+  {
+    "title": "simon plouffe",
+    "author": "mathematical constants",
+    "path": "/Users/shankara/UG/math/public domain books/mathematical constants - simon plouffe.epub",
+    "category": "Public Domain Books",
+    "extension": ".epub",
+    "thumbnail": "/thumbnails/ae123c8cfaeaa6a76e24f9af0a5b3d50.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Project Gutenberg eBook #26839: Mathematical Recreations and Essays",
+    "author": "W. W. Rouse Ball",
+    "path": "/Users/shankara/UG/math/public domain books/mathematical recreations and essays - rouse ball.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/dd447ff8e3dafd8606a8218ba3fe38e0.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Project Gutenberg eBook #59248: The Mathematical Theory of Relativity",
+    "author": "Arthur Stanley Eddington",
+    "path": "/Users/shankara/UG/math/public domain books/mathematical theory of relativity - eddington.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/af3bb65dee1c89fe26473280af7479a9.png",
+    "isFavorite": false
+  },
+  {
+    "title": "albert einstein ",
+    "author": "meaning of relativity",
+    "path": "/Users/shankara/UG/math/public domain books/meaning of relativity - albert einstein .epub",
+    "category": "Public Domain Books",
+    "extension": ".epub",
+    "thumbnail": "/thumbnails/812e1930ecfa0439ae313525b20735f9.png",
+    "isFavorite": false
+  },
+  {
+    "title": "henry parker",
+    "author": "non eucledian geometry",
+    "path": "/Users/shankara/UG/math/public domain books/non eucledian geometry - henry parker.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/211af99b293f0cfbecc7a826987c190f.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Project Gutenberg eBook #50977: On Multiple Algebra.",
+    "author": "Josiah Willard Gibbs",
+    "path": "/Users/shankara/UG/math/public domain books/on multiple algebra - willard gibbs.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/10c202c64253e1569349991de8aa94bd.png",
+    "isFavorite": false
+  },
+  {
+    "title": "mary everest boole",
+    "author": "philosophy and fun of algebra",
+    "path": "/Users/shankara/UG/math/public domain books/philosophy and fun of algebra - mary everest boole.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/81c6fe169f60b5f6c806e88537c83613.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Project Gutenberg eBook #33063: Plane Geometry",
+    "author": "George Albert Wentworth",
+    "path": "/Users/shankara/UG/math/public domain books/plane geometry - g a wentworth.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/7f288bc09827914a39d1300f907de9a0.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Project Gutenberg eBook #40624: A Scrap-Book of Elementary Mathematics",
+    "author": "William F. White",
+    "path": "/Users/shankara/UG/math/public domain books/scarpbook of elementary mathematics - william f white.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/164235bce737a4f3aa3b85dc5b5ad487.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Project Gutenberg eBook #29914: Short Cuts in Figures",
+    "author": "A. Frederick Collins",
+    "path": "/Users/shankara/UG/math/public domain books/shortcuts in figures - frederick collins.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/7d6ea5f1a41e348559a277adab806ef2.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Project Gutenberg eBook #37030: Some Famous Problems of the Theory of Numbers and in particular Waring's Problem",
+    "author": "G. H. Hardy",
+    "path": "/Users/shankara/UG/math/public domain books/some famous problems on theory of numbers - g h hardy.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/0f0fd19c648aeab06aa92ae83fdf1e4e.png",
+    "isFavorite": false
+  },
+  {
+    "title": "alexander macfarlane",
+    "author": "ten british mathematicians of the nineteenth centure",
+    "path": "/Users/shankara/UG/math/public domain books/ten british mathematicians of the nineteenth centure - alexander macfarlane.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/499ee0abb2709f8102b0eb1395c164bf.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Project Gutenberg eBook #57355: The Foundations of Mathematics.",
+    "author": "Paul Carus",
+    "path": "/Users/shankara/UG/math/public domain books/the foundations of mathematics - paul carus.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/86facec92ec9919f6519819202297a88.png",
+    "isFavorite": false
+  },
+  {
+    "title": "The Project Gutenberg eBook #38993: The Integration of Functions of a Single Variable",
+    "author": "Hardy, G. H.",
+    "path": "/Users/shankara/UG/math/public domain books/the integration of functions of a single variable - g h hardy.pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/58cf1ffce4027fadfd76c55fe38a4417.png",
+    "isFavorite": false
+  },
+  {
+    "title": "ditchfield",
+    "author": "the romance of mathematics",
+    "path": "/Users/shankara/UG/math/public domain books/the romance of mathematics - ditchfield.epub",
+    "category": "Public Domain Books",
+    "extension": ".epub",
+    "thumbnail": "/thumbnails/dfcc24613f791a5f01e8eea9c1086149.png",
+    "isFavorite": false
+  },
+  {
+    "title": "simon plouffe ",
+    "author": "the value of zeta(3)",
+    "path": "/Users/shankara/UG/math/public domain books/the value of zeta(3) - simon plouffe .epub",
+    "category": "Public Domain Books",
+    "extension": ".epub",
+    "thumbnail": "/thumbnails/f84f74acbcdfbc56ae9f5cc6fef1a768.png",
+    "isFavorite": false
+  },
+  {
+    "title": "carmichael ",
+    "author": "theory of numbers",
+    "path": "/Users/shankara/UG/math/public domain books/theory of numbers - carmichael .pdf",
+    "category": "Public Domain Books",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/6ef176d711cdc7073567b3eb7f6d1fcd.png",
+    "isFavorite": false
+  },
+  {
+    "title": "reading-list",
+    "author": "Unknown Author",
+    "path": "/Users/shankara/UG/math/reading-list.pdf",
+    "category": "Math",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/6dc92dadda9d36a460abd2481944cafe.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Microsoft Word - square-root-chart",
+    "author": "Athiappan",
+    "path": "/Users/shankara/UG/math/square root/perfect-square-roots-chart-1-50.pdf",
+    "category": "Square Root",
+    "extension": ".pdf",
+    "thumbnail": "/thumbnails/3250635025cd49dc01a55b82c9e76d11.png",
+    "isFavorite": false
+  }
+]
