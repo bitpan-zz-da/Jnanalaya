@@ -1,4 +1,3 @@
-console.log('Server.js is running...');
 const express = require('express');
 const fs = require('fs');
 const path = require('path');
@@ -22,10 +21,8 @@ let allBooks = []; // This will now be loaded from metadata.json
 if (fs.existsSync(favoritesPath)) {
     const favsData = fs.readFileSync(favoritesPath);
     favorites = new Set(JSON.parse(favsData));
-    console.log(`Loaded ${favorites.size} favorites from ${favoritesPath}`);
 } else {
     fs.writeFileSync(favoritesPath, JSON.stringify([]));
-    console.log(`Created empty favorites.json at ${favoritesPath}`);
 }
 
 // Load metadata on startup
@@ -36,7 +33,6 @@ if (fs.existsSync(metadataPath)) {
         isFavorite: favorites.has(book.path),
         thumbnail: book.thumbnail && fs.existsSync(path.join(__dirname, 'public', book.thumbnail)) ? book.thumbnail : null
     }));
-    console.log(`Loaded ${allBooks.length} books from metadata.json`);
 } else {
     console.error('metadata.json not found. Please run generate_metadata.js first.');
 }
@@ -91,21 +87,20 @@ app.get('/api/books', async (req, res) => {
 });
 
 app.post('/api/toggle-favorite', (req, res) => {
-    try {
-        const { path } = req.body;
-        console.log('Toggling favorite for:', path);
-        if (favorites.has(path)) {
-            favorites.delete(path);
-        } else {
-            favorites.add(path);
-        }
-        fs.writeFileSync(favoritesPath, JSON.stringify([...favorites]));
-        console.log('Favorites updated:', [...favorites]);
-        res.json({ success: true, isFavorite: favorites.has(path) });
-    } catch (error) {
-        console.error('Error in /api/toggle-favorite:', error);
-        res.status(500).json({ success: false, error: error.message });
+    const { path } = req.body;
+    if (favorites.has(path)) {
+        favorites.delete(path);
+    } else {
+        favorites.add(path);
     }
+    fs.writeFile(favoritesPath, JSON.stringify([...favorites]), (err) => {
+        if (err) {
+            console.error('Error writing to favorites.json:', err);
+            res.status(500).json({ success: false, error: 'Error writing to favorites.json' });
+        } else {
+            res.json({ success: true, isFavorite: favorites.has(path) });
+        }
+    });
 });
 
 app.get('/api/open-book', (req, res) => {

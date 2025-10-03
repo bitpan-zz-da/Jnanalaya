@@ -64,9 +64,36 @@ const App = () => {
         };
     }, []); // Runs only once on mount
 
+    const allCategories = ['All', 'Favorites', ...new Set(books.map(book => book.category).filter(cat => cat !== 'Favorites'))];
+
+    const getSortedBooks = React.useMemo(() => {
+        let sortableBooks = [...books];
+        if (sortOrder === 'title-asc') {
+            return sortableBooks.sort((a, b) => a.title.localeCompare(b.title));
+        } else if (sortOrder === 'title-desc') {
+            return sortableBooks.sort((a, b) => b.title.localeCompare(a.title));
+        } else if (sortOrder === 'author-asc') {
+            return sortableBooks.sort((a, b) => a.author.localeCompare(b.author));
+        } else if (sortOrder === 'author-desc') {
+            return sortableBooks.sort((a, b) => b.author.localeCompare(a.author));
+        }
+        return sortableBooks; // Default to original order if no sort
+    }, [books, sortOrder]);
+
+    const filteredAndSortedBooks = React.useMemo(() => {
+        const booksToFilter = getSortedBooks;
+        const filtered = booksToFilter.filter(book => {
+            const categoryMatch = selectedCategory === 'All' ||
+                                  (selectedCategory === 'Favorites' ? book.isFavorite : book.category === selectedCategory);
+            const searchMatch = book.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
+                                book.author.toLowerCase().includes(searchTerm.toLowerCase());
+            return categoryMatch && searchMatch;
+        });
+        return filtered;
+    }, [getSortedBooks, selectedCategory, searchTerm]);
+
     // Manage rendering based on filteredAndSortedBooks (staggered on initial load, instant otherwise)
     React.useEffect(() => {
-        console.log('filteredAndSortedBooks updated:', filteredAndSortedBooks);
         setVisibleBooks([]); // Clear visible books whenever filtered/sorted list changes
         let animationFrameId;
 
@@ -115,6 +142,7 @@ const App = () => {
         };
     }, [filteredAndSortedBooks, isLoading, selectedCategory, initialLoadComplete]);
 
+
     const checkScrollTop = () => {
         if (!showScroll && window.pageYOffset > 400) setShowScroll(true);
         else if (showScroll && window.pageYOffset <= 400) setShowScroll(false);
@@ -140,35 +168,6 @@ const App = () => {
             body: JSON.stringify({ path: bookPath }),
         });
     };
-
-    const allCategories = ['All', 'Favorites', ...new Set(books.map(book => book.category).filter(cat => cat !== 'Favorites'))];
-
-    const getSortedBooks = React.useMemo(() => {
-        console.log('Sorting books by:', sortOrder);
-        let sortableBooks = [...books];
-        if (sortOrder === 'title-asc') {
-            return sortableBooks.sort((a, b) => a.title.localeCompare(b.title));
-        } else if (sortOrder === 'title-desc') {
-            return sortableBooks.sort((a, b) => b.title.localeCompare(a.title));
-        } else if (sortOrder === 'author-asc') {
-            return sortableBooks.sort((a, b) => a.author.localeCompare(b.author));
-        } else if (sortOrder === 'author-desc') {
-            return sortableBooks.sort((a, b) => b.author.localeCompare(a.author));
-        }
-        return sortableBooks; // Default to original order if no sort
-    }, [books, sortOrder]);
-
-    const filteredAndSortedBooks = React.useMemo(() => {
-        const booksToFilter = getSortedBooks;
-        const filtered = booksToFilter.filter(book => {
-            const categoryMatch = selectedCategory === 'All' || 
-                                  (selectedCategory === 'Favorites' ? book.isFavorite : book.category === selectedCategory);
-            const searchMatch = book.title.toLowerCase().includes(searchTerm.toLowerCase()) || 
-                                book.author.toLowerCase().includes(searchTerm.toLowerCase());
-            return categoryMatch && searchMatch;
-        });
-        return filtered;
-    }, [getSortedBooks, selectedCategory, searchTerm]);
 
     const toggleTheme = () => setTheme(theme === 'light' ? 'dark' : 'light');
 
